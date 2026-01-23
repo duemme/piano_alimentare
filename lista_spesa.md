@@ -88,31 +88,28 @@
 ## 🌾 CARBOIDRATI
 
 ### Cereali e Derivati
-- [ ] **Fiocchi d'avena**: 500g
-  - Porridge: 140g
-  - Yogurt bowl: 50g
-  - Energy balls: 100g
-  - Uso generale
+- [ ] **Fiocchi d'avena**: 290g (o 590g se fai granola homemade)
+  - Porridge (2x): 140g (60g + 80g)
+  - Yogurt bowl: 50g (se usi fiocchi diretti)
+  - Energy balls batch: 100g
+  - **Opzionale - Granola homemade batch**: 350g (sostituisce i 50g sopra)
 
-- [ ] **Riso basmati**: 600g
-  - Curry: 120g
-  - Poké bowl: 120g
-  - Burrito bowl: 90g
-  - Chili: 60g (20g crudo)
-  - Teriyaki: 240g cotto
-  - Uso generale
+- [ ] **Riso basmati**: 500g
+  - Curry (1x): 120g crudo
+  - Poké bowl (1x): 120g crudo
+  - Burrito bowl (1x): 90g crudo
+  - Chili (1x): 20g crudo (60g cotto)
+  - Teriyaki (1x): 80g crudo (240g cotto)
+  - Buffer meal prep/extra: 70g
 
 - [ ] **Riso Carnaroli/Arborio**: 100g
-  - Risotto funghi
+  - Risotto funghi (1x): 100g
 
 - [ ] **Farro perlato**: 100g
-  - Insalata farro
-
-- [ ] **Quinoa**: 70g
-  - Buddha bowl
+  - Insalata farro (1x): 100g
 
 - [ ] **Pasta integrale**: 110g
-  - Pasta pomodoro
+  - Pasta pomodoro (1x): 110g
 
 ### Pane e Prodotti da Forno
 - [ ] **Pane integrale a fette**: 1 pacco (500g circa)
@@ -132,21 +129,19 @@
   - Frittata: 100g
   - Altre preparazioni: 150g
 
-- [ ] **Patate dolci**: 300g
-  - Salmone forno: 150g
-  - Buddha bowl: 100g
-  - Riserva: 50g
+- [ ] **Patate dolci**: 200g
+  - Salmone forno (1x): 150g
+  - Buffer: 50g
 
 ---
 
 ## 🥗 VERDURE FRESCHE
 
 ### Verdure a Foglia
-- [ ] **Spinaci freschi**: 300g
-  - Frittata: 50g
-  - Green smoothie: 50g
-  - Buddha bowl: 50g
-  - Uso generale
+- [ ] **Spinaci freschi**: 200g
+  - Frittata (1x): 50g
+  - Green smoothie (1x): 50g
+  - Uso generale insalate: 100g
 
 - [ ] **Lattuga iceberg/romana**: 2 teste
   - Tacos: 50g
@@ -156,8 +151,6 @@
   - Insalata farro: 50g
   - Piadine varie
 
-- [ ] **Cavolo riccio**: 100g (opzionale)
-  - Buddha bowl
 
 ### Pomodori
 - [ ] **Pomodorini ciliegino**: 1kg
@@ -183,12 +176,11 @@
   - Chili: 1 cucchiaino
 
 ### Verdure Miste
-- [ ] **Zucchine**: 1kg
-  - Pasta: 100g
-  - Frittata: 80g
-  - Merluzzo: 100g
-  - Buddha bowl prep
-  - Uso generale
+- [ ] **Zucchine**: 800g
+  - Pasta pomodoro (1x): 100g
+  - Frittata (1x): 80g
+  - Merluzzo forno (1x): 100g
+  - Uso generale contorni: 520g
 
 - [ ] **Peperoni misti** (rossi, gialli): 800g
   - Shakshuka: 80g
@@ -198,18 +190,17 @@
   - Tacos: prep
   - Uso generale
 
-- [ ] **Broccoli**: 500g
-  - Salmone: 150g
-  - Buddha bowl: 80g
-  - Poké bowl: 50g
-  - Teriyaki: 80g
+- [ ] **Broccoli**: 400g
+  - Salmone forno (1x): 150g
+  - Poké bowl (1x): 50g
+  - Teriyaki (1x): 80g
+  - Buffer: 120g
 
-- [ ] **Carote**: 1kg
-  - Poké bowl: 50g
-  - Buddha bowl: 50g
-  - Hummus bastoncini: 300g
-  - Teriyaki: 50g
-  - Uso generale
+- [ ] **Carote**: 800g
+  - Poké bowl (1x): 50g
+  - Hummus bastoncini snack: 300g
+  - Teriyaki (1x): 50g
+  - Uso generale contorni: 400g
 
 - [ ] **Cetrioli**: 500g
   - Poké bowl: 50g
@@ -261,12 +252,12 @@
 
 - [ ] **Arance**: 2-3 (opzionale spuntini)
 
-- [ ] **Avocado**: 4-5 pezzi
-  - Toast: 60g
-  - Poké: 30g
-  - Burrito: 30g
-  - Tacos: 30g
-  - Buddha bowl: 30g
+- [ ] **Avocado**: 4 pezzi (circa 150g l'uno)
+  - Toast uova (1x): 60g (1/2 avocado)
+  - Poké bowl (1x): 30g
+  - Burrito bowl (1x): 30g
+  - Tacos (1x): 30g
+  - Totale: 150g (1 avocado pieno)
 
 ---
 
@@ -280,8 +271,8 @@
   - Energy balls: opzionale
 
 - [ ] **Noci**: 100g
-  - Spuntini: 60g
-  - Buddha bowl: uso
+  - Spuntini (3x a 20g): 60g
+  - Buffer: 40g
 
 - [ ] **Nocciole**: 50g (opzionale)
   - Spuntini
@@ -303,25 +294,21 @@
 - [ ] **Semi di sesamo**: 1 busta
   - Poké, teriyaki, condimenti
 
-- [ ] **Semi di zucca**: 50g
-  - Buddha bowl: 10g
-
-- [ ] **Semi di girasole**: 50g
-  - Buddha bowl: 10g
 
 ---
 
 ## 🫘 LEGUMI (in scatola o secchi)
 
-- [ ] **Fagioli rossi in scatola**: 2 scatole (400g)
-  - Chili: 120g
-  - Burrito bowl: 80g
+- [ ] **Fagioli rossi in scatola**: 1 scatola (400g = 240g scolati)
+  - Chili (1x): 120g scolati
+  - Burrito bowl (1x): 80g scolati
+  - Totale: 200g scolati
 
 - [ ] **Fagioli borlotti** (opzione burrito): 1 scatola
 
-- [ ] **Ceci in scatola**: 3 scatole (400g)
-  - Hummus batch: 400g
-  - Buddha bowl: 150g
+- [ ] **Ceci in scatola**: 2 scatole (400g = 480g scolati)
+  - Hummus batch settimanale: 400g scolati
+  - Buffer: 80g
 
 - [ ] **Edamame surgelati**: 1 busta (300g)
   - Poké: 50g
