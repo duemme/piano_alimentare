@@ -3,7 +3,6 @@
 > Piano nutrizionale completo per fitness con integrazione Bimby TM31 e focus su cucina italiana e internazionale
 
 [![Bimby TM31](https://img.shields.io/badge/Bimby-TM31%20Optimized-00a86b?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAAxAAAAMQBwzAkQAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAABnSURBVCiRY2AYBaNgFIwCmgFGRkb/DAwMTxgYGP4S4WYmBgYGZgYGhv8MDAwvGRgY/hPh5v8gNRgaUdxISMOHDx/+49NAyM3/cWnA5Wb0MBg1cNTAUQNHDRw1cBSMglEwRAEDAwMAacEPtlmXmWQAAAAASUVORK5CYII=)](https://www.bimby.it)
-[![Cucina Italiana](https://img.shields.io/badge/Cucina-Italiana%20%F0%9F%87%AE%F0%9F%87%B9-green?style=flat-square)](https://github.com)
 [![Ricette](https://img.shields.io/badge/Ricette-24%20complete-blue?style=flat-square)](ricette/)
 [![Meal Prep](https://img.shields.io/badge/Meal%20Prep-Ready-orange?style=flat-square)](meal_prep_guide.md)
 [![Licenza](https://img.shields.io/badge/Licenza-MIT-lightgrey?style=flat-square)](LICENSE)

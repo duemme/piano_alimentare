@@ -16,13 +16,13 @@
   - Teriyaki: 100g
   - Tacos: 110g
 
+- [ ] **Carne macinata tacchino**: 120g
+  - Polpette: 120g
+
 ### Carni Rosse
 - [ ] **Carne macinata manzo** (90% magra): 200g
   - Chili con carne: 80g
   - Polpette (se usi manzo): opzionale
-
-- [ ] **Carne macinata tacchino**: 150g
-  - Polpette: 120g
 
 ### Pesce
 - [ ] **Filetto di salmone fresco**: 250-300g
@@ -30,7 +30,7 @@
   - Poké bowl: 150g
 
 - [ ] **Filetto di merluzzo fresco**: 140g
-  - Merluzzo forno verdure
+  - Merluzzo forno verdure: 140g
 
 - [ ] **Tonno in scatola al naturale**: 4 scatolette (da 80g sgocc.)
   - Insalata farro: 160g
