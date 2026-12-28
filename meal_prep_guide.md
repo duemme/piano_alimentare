@@ -5,14 +5,14 @@
 ---
 
 ## 📋 Indice
-1. [Filosofia Meal Prep](#filosofia-meal-prep)
-2. [Vantaggi Bimby per Meal Prep](#vantaggi-bimby-per-meal-prep)
-3. [Attrezzatura Necessaria](#attrezzatura-necessaria)
-4. [Timeline Ottimizzata Domenica](#timeline-ottimizzata-domenica)
-5. [Ricette Top Meal Prep](#ricette-top-meal-prep)
-6. [Sistema Conservazione](#sistema-conservazione)
-7. [Consumo Durante la Settimana](#consumo-durante-la-settimana)
-8. [Checklist e Template](#checklist-e-template)
+1. [Filosofia Meal Prep](#-filosofia-meal-prep)
+2. [Vantaggi Bimby per Meal Prep](#-vantaggi-bimby-per-meal-prep)
+3. [Attrezzatura Necessaria](#-attrezzatura-necessaria)
+4. [Timeline Ottimizzata Domenica](#-timeline-ottimizzata-domenica-2-3-ore)
+5. [Ricette Top Meal Prep](#-ricette-top-meal-prep)
+6. [Sistema Conservazione](#-sistema-conservazione)
+7. [Consumo Durante la Settimana](#-consumo-durante-la-settimana)
+8. [Checklist e Template](#-checklist-e-template)
 
 ---
 
@@ -149,241 +149,160 @@
 
 ---
 
-### 🚀 SESSIONE MEAL PREP (2h 30min)
+### 🎯 Cosa Si Prepara (e Cosa No)
 
-> **Strategia**: Bimby + Forno lavorano in parallelo mentre tu prepari manualmente
+La sessione prepara **esattamente** ciò che serve al [piano settimanale](piano_settimanale.md), con le quantità della [lista spesa](lista_spesa.md). I piatti che si conservano poco si cucinano freschi in 10-20 minuti. Qui sotto la sessione completa per la **Settimana A**; per la Settimana B vedi [più avanti](#-settimana-b-cosa-cambia).
+
+| Domenica (batch) | Per | Conservazione |
+|---|---|---|
+| Hummus (1 batch) | Spuntini Lun e Gio + scorta | Frigo, 4-5 giorni |
+| Energy balls (1 batch, 10 palline) | Spuntini Mer e Ven | Frigo 2 settimane / freezer |
+| Curry di pollo + riso (1 porzione) | Pranzo Mar | Frigo |
+| Riso + fagioli e pollo speziato (1 porzione) | Pranzo Mer | Frigo |
+| Polpette al sugo (1 porzione) | Cena Mer | Frigo |
+| Chili con carne + riso (1 porzione) | Cena Gio | **Freezer**, scongelare mercoledì sera |
+| Farro cotto (100g crudo) | Pranzo Ven | **Freezer**, scongelare giovedì sera |
+| Patate dolci arrosto (250g) | Cena Mar | Frigo |
+| 3 smoothie pack | Spuntini Mar, Gio, Sab | Freezer |
+| 4 sacchettini di frutta secca | Spuntini Lun, Mer, Sab, Dom | Dispensa |
+| 2 uova sode | Spuntini con hummus Lun e Gio | Frigo con il guscio, fino a 5 giorni |
+
+**Si cucina fresco**: risotto (Lun, 20 min Bimby), frittata (Lun), pancakes (Mar), salmone (Mar), poké con salmone a vapore (Gio), shakshuka (Ven), merluzzo (Ven), pasta (Sab), teriyaki (Sab), fagioli e tonno (Dom, 5 min). Il pesce è sempre cotto il giorno stesso.
+
+> **Vuoi più porzioni per le settimane successive?** Puoi moltiplicare chili, curry e polpette e congelare le porzioni extra. Ricordati però di aumentare le quantità della lista spesa, che è calcolata sulla sola settimana del piano.
 
 ---
 
-#### ⏰ ORE 0:00-0:15 | Setup Iniziale (15 min)
+### 🚀 SESSIONE MEAL PREP (circa 2 ore)
 
-**Tu fai manualmente**:
-- [ ] Disporre tutti ingredienti su piano di lavoro
-- [ ] Prep verdure da infornare:
-  - Tagliare 300g pollo a cubetti/strisce → teglia 1
-  - Tagliare 500g patate dolci a cubetti → teglia 1
-  - Marinare pollo con spezie (paprika, cumino, olio)
-  - Condire patate (olio, sale, cannella)
-- [ ] Prep verdure da grigliare:
-  - Tagliare 500g zucchine a rondelle → teglia 2
-  - Tagliare 300g peperoni a listarelle → teglia 2
-  - Condire (olio, sale, pepe)
+> **Strategia**: Bimby + forno lavorano in parallelo mentre tu prepari manualmente
+
+---
+
+#### ⏰ ORE 0:00-0:15 | Setup e Forno
+
+**Tu fai**:
+- [ ] Disporre tutti gli ingredienti sul piano di lavoro
+- [ ] Accendere il forno a 200°C
+- [ ] Tagliare 250g patate dolci a cubetti, condire con 1/2 cucchiaio olio (5g), cannella e sale
 
 **Forno**:
-- [ ] **IN FORNO teglia 1**: Pollo + patate dolci (40 min a 200°C)
+- [ ] **IN FORNO**: patate dolci (30-35 min a 200°C)
 
 ---
 
-#### ⏰ ORE 0:15-0:30 | Bimby Batch 1 + Prep Manuale (15 min)
-
-**🤖 Bimby START**:
-- [ ] **Riso Batch Grande** (300g riso + 700ml acqua)
-  - **13 min/100°C/vel 1**
-  - → Sufficiente per 3-4 pasti (Poké, Burrito bowl, Teriyaki, Chili base)
-  - Bimby lavora in automatico → tu sei libero!
-
-**Tu fai mentre Bimby lavora** (mani libere!):
-- [ ] Sbollentare uova per uova sode (pentola tradizionale, 10 min)
-- [ ] Tagliare verdure crude per snack:
-  - Carote bastoncini → contenitore con acqua
-  - Cetrioli bastoncini → contenitore con acqua
-  - Peperoni strisce → contenitore
-- [ ] Lavare e asciugare lattuga/insalate
-- [ ] Porzionare frutta secca in sacchettini 20g
-
-**Timer suona Bimby (min 13)**:
-- [ ] Trasferire riso in contenitore grande → far raffreddare
-
----
-
-#### ⏰ ORE 0:30-0:45 | Bimby Batch 2 + Check Forno (15 min)
+#### ⏰ ORE 0:15-0:30 | Bimby: Hummus ed Energy Balls
 
 **🤖 Bimby**:
-- [ ] Pulire boccale veloce (acqua calda + goccia sapone: 30 sec/vel 5)
-- [ ] **Chili con Carne Batch** (4 porzioni)
-  - Quadruplicare ingredienti ricetta
-  - Procedura standard Bimby
-  - **20 min/100°C/vel 1**
-  - Batch grande migliora sapore!
+- [ ] **Hummus** (ricetta batch: 400g ceci): **3 min** totali → barattolo di vetro in frigo
+- [ ] Sciacquare il boccale
+- [ ] **Energy balls** (10 palline): tritare avena **10 sec/vel 7**, impastare **20 sec/vel 4**
 
-**Forno** (min 30 dall'inizio):
-- [ ] Controllare pollo + patate (dovrebbe essere quasi pronto)
-- [ ] **IN FORNO teglia 2**: Verdure grigliate (20 min a 200°C)
+**Tu fai**:
+- [ ] Formare le 10 palline con le mani umide → frigo 30 min
+- [ ] Porzionare 4 sacchettini di frutta secca (15g mandorle, 10g noci, 2 × 10g nocciole)
+- [ ] Bollire 2 uova (9 minuti) → frigo con il guscio
+
+---
+
+#### ⏰ ORE 0:30-0:55 | Bimby: Curry di Pollo
+
+**🤖 Bimby**:
+- [ ] **Curry di pollo** (1 porzione, procedura della ricetta): **circa 20 min**
 
 **Tu fai mentre Bimby lavora**:
-- [ ] Prep ingredienti per energy balls (misurare tutto in ciotola)
-- [ ] Prep ingredienti per hummus (scolare ceci, misurare)
-- [ ] Tagliare frutta fresca (mele lavate, banane preparate)
+- [ ] Preparare i 3 smoothie pack (frutta + semi + burro di arachidi/cacao: tutto tranne latte e proteine) → freezer
+- [ ] Tagliare cipolla, aglio e peperone per il chili
 
-**Timer suona Bimby (min 20)**:
-- [ ] Assaggiare chili, regolare sale/spezie
-- [ ] Trasferire in contenitore grande
+**Forno** (min 35):
+- [ ] **TIRARE FUORI** le patate dolci → raffreddare → contenitore in frigo
 
 ---
 
-#### ⏰ ORE 0:45-1:00 | Bimby Batch 3 + Controllo Forno (15 min)
-
-**Forno** (min 45):
-- [ ] **TIRARE FUORI teglia 1**: Pollo + patate dolci cotti
-- [ ] Far raffreddare su piano
+#### ⏰ ORE 0:55-1:10 | Bimby: Riso per Curry, Burrito Bowl e Chili
 
 **🤖 Bimby**:
-- [ ] Pulire boccale veloce
-- [ ] **Curry di Pollo Batch** (3-4 porzioni)
-  - Triplicare ingredienti ricetta
-  - Procedura standard
-  - **20 min/100°C/vel 1**
-  - Altro piatto settimana pronto!
+- [ ] Trasferire il curry in un contenitore, sciacquare il boccale
+- [ ] 1 litro d'acqua + sale nel boccale, **245g riso basmati** nel cestello (115g per il curry, 70g per il burrito bowl, 60g per il chili)
+- [ ] Nel Varoma: 80g fagioli scolati (per il burrito bowl)
+- [ ] Cuocere **14 min/Varoma/vel 4**
 
-**Tu fai mentre Bimby lavora**:
-- [ ] Porzionare pollo e patate dolci raffreddati in contenitori singoli
-- [ ] Etichettare: "Pollo speziato - giorno X" / "Patate dolci - consumare entro gg/mm"
-- [ ] Prep polpette se previste:
-  - Ammollare pane nel latte
-  - Preparare ciotola con ingredienti
+**Tu fai**:
+- [ ] Preparare l'impasto delle polpette (pane ammollato nel latte, tacchino, uovo, parmigiano)
 
-**Timer suona Bimby (min 20)**:
-- [ ] Trasferire curry in contenitori (3-4 porzioni singole)
+**Fine cottura**:
+- [ ] Stendere il riso in un contenitore basso per raffreddarlo in fretta, poi frigo entro 1 ora
+- [ ] Porzionare: riso del curry insieme al curry, riso + fagioli per il burrito bowl, riso del chili in freezer
 
 ---
 
-#### ⏰ ORE 1:00-1:15 | Bimby Batch 4 + Verdure Forno (15 min)
-
-**Forno** (min 60):
-- [ ] **TIRARE FUORI teglia 2**: Verdure grigliate
-- [ ] Far raffreddare
+#### ⏰ ORE 1:10-1:35 | Bimby: Polpette al Sugo
 
 **🤖 Bimby**:
-- [ ] Pulire boccale
-- [ ] **Polpette al Sugo** (opzionale, 15-20 polpette)
-  - Fase 1: Impasto polpette **20 sec/vel 4**
-  - Formare polpette manualmente (5 min)
-  - Fase 2: Sugo pomodoro **5 min/100°C/vel 1**
-  - Fase 3: Cuocere polpette nel sugo **15 min/100°C/vel 1**
+- [ ] **Polpette al sugo** (1 porzione, procedura della ricetta): **circa 20 min**
 
 **Tu fai**:
-- [ ] Mentre Bimby fa polpette → porzionare verdure grigliate
-- [ ] Etichettare contenitori verdure
+- [ ] Cuocere in padella il pollo speziato del burrito bowl (130g, 6-8 min, 75°C al cuore) → contenitore separato
+- [ ] Etichettare i contenitori (nome, data, "consumare entro")
 
 ---
 
-#### ⏰ ORE 1:15-1:30 | Bimby Batch 5 - Salse e Snack (15 min)
+#### ⏰ ORE 1:35-2:00 | Bimby: Chili e Farro
 
 **🤖 Bimby**:
-- [ ] **Hummus Batch Grande** (10 porzioni)
-  - 800g ceci, doppio tutto
-  - **3 min/vel 8** totali
-  - Trasferire in barattolo vetro grande
-
-- [ ] Pulire boccale
-
-- [ ] **Energy Balls** (20 palline)
-  - Doppia ricetta
-  - Tritare avena: **10 sec/vel 7**
-  - Impastare: **20 sec/vel 4**
-  - **10 min** totali con formatura manuale
+- [ ] **Chili con carne** (1 porzione, procedura della ricetta) → contenitore **in freezer** appena tiepido
+- [ ] Sciacquare il boccale
+- [ ] 1 litro d'acqua + sale, **100g farro perlato** nel cestello: **20 min/Varoma/vel 4**
+- [ ] Raffreddare in fretta il farro → freezer (pranzo di venerdì)
 
 **Tu fai**:
-- [ ] Mentre Bimby fa energy balls → preparare barattoli overnight oats:
-  - 4 barattoli con avena + semi chia + cannella
-  - Etichettare: "Aggiungere latte sera prima"
+- [ ] Pulire e riordinare
 
 ---
 
-#### ⏰ ORE 1:30-1:45 | Bimby Batch 6 - Ultimo Piatto (15 min)
+#### ⏰ Organizzazione Frigo e Freezer
 
-**🤖 Bimby** (opzionale):
-- [ ] **Risotto Funghi Batch** (3 porzioni)
-  - Tripla ricetta
-  - **20 min/100°C/vel 1 senso antiorario**
-  - Perfetto per Lun-Mer-Ven
+**Frigo**:
+- [ ] Curry + riso (Mar)
+- [ ] Patate dolci (Mar)
+- [ ] Kit burrito bowl: riso+fagioli, pollo (Mer)
+- [ ] Polpette al sugo (Mer)
+- [ ] Hummus, energy balls
 
-**OPPURE**:
-- [ ] **Salsa Pomodoro Base** (1 litro)
-  - Per pasta settimanale
-  - **15 min/100°C/vel 1**
-
-**Tu fai**:
-- [ ] Formare energy balls con mani umide
-- [ ] Disporre in contenitore con carta forno tra strati
-- [ ] Mettere in frigo
-
----
-
-#### ⏰ ORE 1:45-2:10 | Porzionamento e Assemblaggio (25 min)
-
-**Adesso tutti i componenti sono pronti!**
-
-**Strategia porzionamento**:
-
-1. **Pasti completi assemblati** (15 min):
-   - [ ] 3x Chili con carne + riso in contenitori → Pranzi Gio, cena altri giorni
-   - [ ] 3x Curry di pollo + riso in contenitori → Pranzi Mar, cena altri giorni
-   - [ ] 2x Buddha bowl componenti separati (ceci, quinoa, verdure, salsa)
-   - [ ] 2x Burrito bowl kit (riso+fagioli, pollo, verdure separate)
-
-2. **Componenti singoli** (5 min):
-   - [ ] Riso rimanente → 2-3 contenitori (Poké bowl, Teriyaki)
-   - [ ] Pollo grigliato → 3 porzioni singole
-   - [ ] Patate dolci → 2 porzioni
-   - [ ] Verdure grigliate → 3 contenitori
-
-3. **Snack pronti** (5 min):
-   - [ ] Hummus in barattolo (1 settimana)
-   - [ ] 10 sacchettini frutta secca pre-porzionata (20g)
-   - [ ] Energy balls in contenitore (2 settimane)
-   - [ ] Verdure crude bastoncini (2 contenitori grandi con acqua)
-   - [ ] 4 barattoli overnight oats semi-preparati
-
-**Etichettatura tutto**:
-- Nome piatto
-- Data prep: gg/mm
-- Consumare entro: gg/mm
-- Macro (opzionale)
-
----
-
-#### ⏰ ORE 2:10-2:30 | Pulizia e Organizzazione (20 min)
-
-**Pulizia**:
-- [ ] Pulire Bimby finale (30 sec: acqua calda + sapone, vel 5)
-- [ ] Lavare teglie forno
-- [ ] Lavare utensili
-- [ ] Pulire piano lavoro
-
-**Organizzazione Frigo**:
-- [ ] **Shelf 1 (Top)**: Pasti completi Lun-Mer
-- [ ] **Shelf 2**: Pasti completi Gio-Sab
-- [ ] **Shelf 3**: Componenti singoli
-- [ ] **Cassetto verdure**: Verdure crude, insalate
-- [ ] **Sportello**: Salse, hummus, condimenti
-
-**Organizzazione Freezer**:
-- [ ] Energy balls (metà) → 1 mese
-- [ ] Polpette extra → 2 mesi
-- [ ] Chili (1-2 porzioni) → backup
-- [ ] Pane a fette → toast veloci
-
-**Checklist Finale**:
-- [ ] Tutti contenitori etichettati ✅
-- [ ] Frigo organizzato per settimana ✅
-- [ ] Freezer con backup ✅
-- [ ] Piano pulito ✅
-- [ ] Lista spesa prossima settimana (iniziare) ✅
+**Freezer**:
+- [ ] Chili + riso (Gio): **spostare in frigo mercoledì sera**
+- [ ] Farro (Ven): **spostare in frigo giovedì sera**
+- [ ] 3 smoothie pack
 
 ---
 
 ### 🎉 COMPLETATO!
 
-**Risultato 2h30 di lavoro**:
-- ✅ 12-15 pasti completi pronti
-- ✅ 15-20 componenti singoli
-- ✅ 20+ snack pronti
-- ✅ Verdure/insalate preparate
-- ✅ Zero stress per tutta la settimana!
+**Risultato di circa 2 ore di lavoro**:
+- ✅ 5 pasti principali già cotti (curry, burrito bowl, polpette, chili, base del farro)
+- ✅ 2 contorni/basi pronti (patate dolci, riso)
+- ✅ 4 spuntini da batch (hummus ×2, energy balls ×2) + 3 smoothie pack + 4 sacchettini frutta secca
+- ✅ Nessun alimento tenuto in frigo oltre i limiti di sicurezza: ciò che serve da giovedì in poi è congelato
 
-**Tempo risparmiato durante settimana**: 10-15 ore!
-**Stress evitato**: Infinito!
+---
+
+### 📘 Settimana B: Cosa Cambia
+
+Stessa logica, piatti diversi (circa 1h30). Quantità esatte nella [lista spesa della Settimana B](lista_spesa.md#-settimana-b).
+
+| Domenica (batch) | Per | Conservazione |
+|---|---|---|
+| Hummus (1 batch) | Spuntini Lun e Mer + scorta | Frigo, 4-5 giorni |
+| Energy balls | Spuntini Ven e Dom (se avanzano dalla settimana A, usa quelle) | Frigo 2 settimane / freezer |
+| Chili con carne + 60g riso (1 porzione) | Cena Mar | Frigo |
+| Polpette al sugo (1 porzione) | Cena Mer | Frigo |
+| Farro cotto (100g crudo) | Pranzo Mer | Frigo |
+| Quinoa (40g crudo), ceci speziati al forno, patate dolci (100g) | Buddha bowl, pranzo Lun | Frigo |
+| 3 uova sode | Buddha bowl Lun, hummus Lun e Mer | Frigo con il guscio |
+| 3 smoothie pack | Spuntini Mar, Gio, Sab | Freezer |
+| 6 sacchettini di frutta secca | Spuntini con frutta | Dispensa |
+
+**Si cucina fresco**: merluzzo (Lun), cous cous (Mar, 15 min), pancakes (Gio), pasta e tacos (Gio), risotto e fagioli e tonno (Ven), poké e teriyaki (Sab), frittata (Dom). **Giovedì sera**: preparare gli overnight oats per venerdì (5 min).
 
 ---
 
@@ -391,98 +310,81 @@
 
 ### Classificazione per Durata Conservazione
 
-#### ⭐⭐⭐ ECCELLENTI (5-7 giorni, migliorano)
-**Prep Domenica → Consumo Sabato**
+Le durate seguono la tabella [Durate Massime Conservazione](#durate-massime-conservazione): **carne e pollo cotti 3-4 giorni in frigo, pesce cotto 1-2 giorni, riso cotto 1-2 giorni**. Per andare oltre si congela.
 
-1. **🤖 Chili con Carne** (Bimby 30 min batch x4)
-   - Migliora ogni giorno (spezie si amalgamano)
-   - Congela benissimo (3 mesi)
+#### ⭐⭐⭐ ECCELLENTI (si congelano benissimo)
+**Prep Domenica → frigo fino a 3 giorni, oppure freezer**
+
+1. **🤖 Chili con Carne**
+   - Migliora dopo 1 giorno (le spezie si amalgamano)
+   - Congela benissimo (3 mesi): nel piano va in freezer e si consuma giovedì
    - Versatile: su riso, patate, tortillas
 
-2. **🤖 Curry di Pollo** (Bimby 25 min batch x3)
-   - Sapore migliora con riposo
-   - Scalda perfettamente
-   - Servi con riso fresco o prep
+2. **🤖 Curry di Pollo**
+   - Sapore migliore dopo il riposo
+   - Frigo 3 giorni, freezer 3 mesi
+   - Nel piano: preparato domenica, mangiato martedì
 
-3. **🤖 Risotto ai Funghi** (Bimby 20 min batch x3)
-   - Mantiene cremosità
-   - Scalda con cucchiaio brodo
-   - Meal prep perfetto!
+3. **🤖 Polpette al Sugo**
+   - Frigo 3 giorni, freezer 3 mesi
+   - Nel piano: preparate domenica, mangiate mercoledì
 
-4. **🤖 Polpette al Sugo** (Bimby completo 35 min)
-   - Ottime fino a 5 giorni
-   - Congelano perfette
-   - Batch grande = efficienza
+4. **Hummus ed Energy Balls**
+   - Hummus: 4-5 giorni in frigo (non si congela bene)
+   - Energy balls: 2 settimane in frigo, 3 mesi in freezer
 
-5. **Buddha Bowl Componenti**
-   - Ceci speziati: 4-5 giorni
-   - Quinoa: 5 giorni
-   - Verdure arrosto: 4 giorni
-   - Salsa tahini: 5-7 giorni
+#### ⭐⭐ BUONE (2-3 giorni, componenti separati)
+**Prep Domenica → consumo entro mercoledì**
 
-#### ⭐⭐ BUONE (3-4 giorni)
-**Prep Domenica → Consumo Mercoledì**
-
-1. **🤖 Burrito Bowl Kit** (componenti separati)
-   - Riso+fagioli Bimby: 4 giorni
-   - Pollo grigliato: 3 giorni
-   - Verdure crude: 2-3 giorni
+1. **🤖 Burrito Bowl Kit**
+   - Riso + fagioli: 1-2 giorni in frigo (o freezer)
+   - Pollo cotto: 3 giorni
+   - Verdure crude e avocado: tagliare al momento
    - Assemblare al momento
 
 2. **Insalata di Farro**
-   - Farro Bimby perfetto: 5 giorni
-   - Con tonno: consumare 2-3 giorni
+   - Farro cotto: 3-5 giorni in frigo, oppure freezer (nel piano: freezer)
+   - Il tonno si aggiunge al momento
    - Condimento separato
 
-3. **Pollo Grigliato Marinato**
-   - Marinare 24h prima = più sapore
-   - Grigliare domenica
-   - Ottimo 3 giorni
-   - Consumo: freddo, tiepido, caldo
+3. **Frittata di Verdure**
+   - Ottima fredda, 2-3 giorni in frigo
+   - Perfetta per la lunch box
 
-4. **Frittata di Verdure**
-   - Ottima fredda!
-   - Perfetta lunch box
-   - 3 giorni frigo
+4. **🤖 Risotto ai Funghi**
+   - Si può preparare il giorno prima e scaldare con un cucchiaio di brodo
+   - Meglio fresco: 20 minuti di Bimby
 
-#### ⭐ MEDIE (1-2 giorni o cucinare fresco)
-**Prep componenti, assemblaggio ultimo**
+#### ⭐ MEDIE (prep dei componenti, cottura al momento)
 
 1. **🤖 Poké Bowl**
-   - Riso Bimby: 4 giorni ✅
-   - Salmone: cuocere giorno stesso ⚠️
-   - Verdure crude: 2-3 giorni ✅
-   - Assemblare fresco
+   - Verdure crude: tagliare fino a 2 giorni prima
+   - Riso e salmone: cuocere insieme il giorno stesso (riso nel cestello, salmone nel Varoma)
 
-2. **Pasta al Pomodoro**
-   - Sugo Bimby: 5-7 giorni ✅
-   - Pollo speziato: 3 giorni ✅
-   - Pasta: cuocere fresca (10 min) ⚠️
-   - Assemblare e mantecare
+2. **Pasta Pollo e Pomodoro**
+   - Sugo: 4-5 giorni in frigo
+   - Pasta e pollo: freschi (15 min)
 
 3. **Pollo Teriyaki**
-   - Pollo marinato: 24h ✅
-   - Verdure tagliate: 2 giorni ✅
-   - Saltare fresco (10 min) ⚠️
-   - Texture migliore
+   - Salsa teriyaki: 1 settimana in frigo
+   - Verdure tagliate: 2 giorni
+   - Saltare fresco (10 min)
 
 #### ❌ NON MEAL PREP
 **Sempre freschi (ma prep parziale possibile)**
 
-1. **Merluzzo al Forno**
-   - Pesce delicato: giorno stesso!
-   - Verdure prep ok
-   - 25 min totali → veloce comunque
+1. **Salmone e Merluzzo al Forno**
+   - Pesce delicato: giorno stesso
+   - Patate dolci e verdure si possono preparare prima
 
 2. **Shakshuka**
-   - Sugo prep: 3-4 giorni ✅
-   - Uova: cuocere fresche ⚠️
-   - 5 min assemblaggio
+   - Sugo: 3-4 giorni in frigo
+   - Uova: cuocere fresche
 
 3. **Toast Uova Avocado**
-   - Troppo veloce per meal prep (10 min)
+   - Troppo veloce per il meal prep (10 min)
    - Avocado ossida
-   - Prep: pane in freezer, uova pronte
+   - Prep: pane in freezer
 
 ---
 
@@ -491,7 +393,7 @@
 ### Regole d'Oro Conservazione
 
 **1. Raffreddare Rapidamente**
-- Cibo cotto → sotto 40°C in 2 ore
+- Cibo cotto → da 60°C a 20°C entro 2 ore, poi in frigo (riso: in frigo entro 1 ora)
 - Metodo: contenitore basso + frigo + ventola
 - Mai mettere bollente in frigo (scalda tutto)
 
@@ -509,7 +411,7 @@
 [Nome Piatto]
 Prep: 12/01
 Consumare entro: 16/01
-Macro: 800 kcal · 100C · 45P · 30G
+Valori: vedi tabella della ricetta
 ```
 
 ### Temperature Sicure
@@ -535,17 +437,18 @@ Macro: 800 kcal · 100C · 45P · 30G
 | Alimento | Giorni | Note |
 |----------|--------|------|
 | Pollo/tacchino cotto | 3-4 | Verificare odore |
-| Carne rossa cotta | 3-5 | Manzo dura più |
+| Carne rossa cotta | 3-4 | |
 | Pesce cotto | 1-2 | Molto delicato |
 | Uova cotte intere | 4-5 | Con guscio meglio |
 | Legumi cotti | 4-5 | Ottimi |
-| Riso/pasta cotti | 4-5 | Oliare leggermente |
-| Quinoa/farro cotti | 5-7 | Durano più pasta |
+| Riso cotto | 1-2 | Raffreddare in fretta (rischio *Bacillus cereus*); per più giorni congelare |
+| Pasta cotta | 3-4 | Oliare leggermente |
+| Quinoa/farro cotti | 3-5 | Per più giorni congelare |
 | Verdure cotte | 3-4 | Controllare muffa |
 | Verdure crude tagliate | 2-3 | In acqua se bastoncini |
 | Insalate | 1-2 | Appassiscono |
-| Salse/sughi | 5-7 | Scalda sempre completamente |
-| Hummus/pesti | 5-7 | In barattolo vetro |
+| Salse/sughi | 4-5 | Scalda sempre completamente |
+| Hummus/pesti | 4-5 | In barattolo vetro |
 | Energy balls | 14 | Contenitore ermetico |
 
 #### Freezer (-18°C)
@@ -664,8 +567,8 @@ Macro: 800 kcal · 100C · 45P · 30G
 - Ricette più elaborate
 - Goditi la cucina!
 
-**Dom**: Cheat day + Meal prep
-- Mattina/pranzo libero
+**Dom**: Pasto libero + Meal prep
+- Pranzo libero
 - Pomeriggio: meal prep 2-3h
 - Reset per settimana
 
@@ -750,25 +653,25 @@ Macro: 800 kcal · 100C · 45P · 30G
 - [ ] Forno preriscaldato 200°C
 
 **□ COTTURE**
-- [ ] Batch 1: Riso grande (Bimby)
-- [ ] Batch 2: Chili con carne (Bimby)
+- [ ] Batch 1: Hummus (Bimby 3 min)
+- [ ] Batch 2: Energy balls (Bimby)
 - [ ] Batch 3: Curry pollo (Bimby)
-- [ ] Batch 4: Polpette (Bimby)
-- [ ] Batch 5: Hummus (Bimby 3 min)
-- [ ] Batch 6: Energy balls (Bimby)
-- [ ] Forno: Pollo + patate dolci
-- [ ] Forno: Verdure grigliate
-- [ ] Tradizionale: Uova sode
+- [ ] Batch 4: Riso 280g + fagioli nel Varoma (Bimby)
+- [ ] Batch 5: Polpette al sugo (Bimby)
+- [ ] Batch 6: Chili con carne (Bimby) → freezer
+- [ ] Batch 7: Farro (Bimby) → freezer
+- [ ] Forno: Patate dolci
+- [ ] Padella: Pollo speziato per il burrito bowl
 
 **□ PREP MANUALE**
 - [ ] Verdure crude tagliate
 - [ ] Insalate lavate
 - [ ] Frutta secca porzionata
-- [ ] Overnight oats preparati
+- [ ] Smoothie pack in freezer
 - [ ] Frutta lavata
 
 **□ PORZIONAMENTO**
-- [ ] 3-4 pasti completi assemblati
+- [ ] 5 pasti completi in contenitori
 - [ ] Componenti singoli divisi
 - [ ] Snack porzionati
 - [ ] Tutto etichettato con data

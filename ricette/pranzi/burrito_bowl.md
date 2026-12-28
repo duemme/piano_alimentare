@@ -6,18 +6,42 @@
 **Porzioni**: 1
 **Compatibilità**: 🤖 Bimby per riso + fagioli simultanei
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 800 kcal
-- Carboidrati: 100g
-- Proteine: 45g
-- Grassi: 30g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 652 | 81g | 47g | 13g | 11g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Burrito Bowl Proteica, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Riso basmati | 70 | 246 | 55 | 5,6 | 0,4 |
+| Fagioli rossi/neri in scatola (peso scolato) | 80 | 88 | 12 | 6,4 | 0,5 |
+| Petto di pollo | 130 | 134 | 0 | 30 | 1,6 |
+| Mais dolce in scatola (scolato) | 50 | 43 | 7,5 | 1,2 | 0,6 |
+| Peperoni | 50 | 14 | 2,2 | 0,5 | 0,1 |
+| Pomodorini / pomodori freschi | 30 | 6 | 0,9 | 0,3 | 0,1 |
+| Avocado | 30 | 49 | 0,6 | 0,6 | 4,5 |
+| Cipolle (bianche/dorate/rosse) | 20 | 8 | 1,5 | 0,2 | 0,0 |
+| Salsa messicana / pico de gallo | 30 | 7 | 1,2 | 0,3 | 0,1 |
+| Yogurt greco 0% grassi | 20 | 11 | 0,7 | 2 | 0,0 |
+| Olio extravergine d'oliva | 5 | 45 | 0 | 0 | 5 |
+| **Totale** | | **652** | **81** | **47** | **13** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Base**:
-- 90g riso basmati o integrale
+- 70g riso basmati o integrale
 - 80g fagioli neri (in scatola, scolati) o fagioli borlotti
-- 120g petto di pollo a strisce
+- 130g petto di pollo a strisce
 
 **Verdure**:
 - 50g mais dolce
@@ -31,7 +55,7 @@
 - 30g salsa messicana (pico de gallo) o salsa pomodoro speziata
 - 20g yogurt greco (per "panna acida")
 - Succo di 1/2 lime
-- 1 cucchiaio olio EVO
+- 1/2 cucchiaio olio EVO (5g)
 - 1 cucchiaino cumino in polvere
 - 1 cucchiaino paprika affumicata
 - 1/2 cucchiaino peperoncino in polvere (chipotle se disponibile)
@@ -42,9 +66,9 @@
 
 ### 🤖 Metodo Bimby TM31 (Efficiente!)
 **Fase 1 - Riso e fagioli insieme**:
-1. Nel boccale: 90g riso + 180ml acqua + pizzico sale
-2. Aggiungere fagioli scolati sopra il riso (si cuociono insieme!)
-3. Cuocere **13 min/100°C/vel 1**
+1. Nel boccale: 1 litro d'acqua + pizzico sale; riso nel cestello
+2. Fagioli scolati nel Varoma, posizionato sopra il boccale (si scaldano a vapore mentre il riso cuoce)
+3. Cuocere **14 min/Varoma/vel 4**
 4. Trasferire in ciotola, tenere da parte
 
 **Fase 2 - Pollo speziato**:

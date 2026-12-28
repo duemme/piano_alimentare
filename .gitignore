@@ -44,3 +44,7 @@ Temporary Items
 
 # Screenshots personali (se ne aggiungi e vuoi privacy)
 # screenshot_*.png
+
+# Python
+__pycache__/
+*.pyc

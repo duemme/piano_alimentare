@@ -6,25 +6,44 @@
 **Porzioni**: 1
 **Compatibilità**: 🔄 Adattabile (Bimby o padella)
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 600 kcal
-- Carboidrati: 60g
-- Proteine: 35g
-- Grassi: 25g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 574 | 58g | 32g | 21g | 12g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Shakshuka Express, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Uova medie | 100 | 138 | 0,7 | 12 | 9,5 |
+| Albume d'uovo | 66 | 32 | 0,5 | 7,3 | 0,1 |
+| Passata di pomodoro | 200 | 52 | 8 | 2,6 | 0,4 |
+| Pane integrale | 100 | 257 | 45 | 9 | 3 |
+| Peperoni | 80 | 23 | 3,6 | 0,8 | 0,2 |
+| Olio extravergine d'oliva | 8 | 72 | 0 | 0 | 8 |
+| **Totale** | | **574** | **58** | **32** | **21** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
-- 3 uova medie
+- 2 uova medie
+- 2 albumi
 - 200g passata di pomodoro
-- 80g pane integrale (2 fette)
+- 100g pane integrale (2-3 fette)
 - 1 spicchio aglio
 - 1/2 peperone rosso (80g)
-- 1 cucchiaio olio EVO (10g)
+- 1 cucchiaio scarso olio EVO (8g)
 - 1 cucchiaino cumino in polvere
 - 1/2 cucchiaino paprika dolce
 - Peperoncino q.b.
 - Sale, pepe
 - Prezzemolo fresco
-- 20g feta sbriciolata (opzionale)
 
 ## Preparazione
 
@@ -38,7 +57,7 @@
 7. Con spatola fare 3 avvallamenti nel sugo
 8. Rompere le uova direttamente negli avvallamenti
 9. Cuocere **5-7 min/90°C/vel 1** fino a cottura desiderata uova (+ tempo per uova più sode)
-10. Servire con pane tostato, feta e prezzemolo
+10. Servire con pane tostato e prezzemolo
 
 **Nota Bimby**: Controllare visivamente cottura uova attraverso foro coperchio
 

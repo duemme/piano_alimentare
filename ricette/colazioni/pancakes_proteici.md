@@ -6,23 +6,43 @@
 **Porzioni**: 1 (4-5 pancakes)
 **Compatibilità**: 🤖 Bimby per impasto + 🍳 Padella per cottura
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 650 kcal
-- Carboidrati: 80g
-- Proteine: 30g
-- Grassi: 20g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 670 | 89g | 38g | 16g | 8g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Pancakes Proteici, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Farina d'avena | 50 | 188 | 30 | 6,5 | 3,5 |
+| Farina 00 | 30 | 106 | 22 | 3,3 | 0,3 |
+| Proteine in polvere (whey) | 15 | 58 | 0,9 | 12 | 0,9 |
+| Uova medie | 100 | 138 | 0,7 | 12 | 9,5 |
+| Latte parzialmente scremato | 100 | 48 | 5 | 3,4 | 1,6 |
+| Banane | 100 | 92 | 20 | 1,1 | 0,3 |
+| Sciroppo d'acero | 15 | 40 | 10 | 0 | 0 |
+| **Totale** | | **670** | **89** | **38** | **16** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
-- 60g farina d'avena (o fiocchi d'avena tritati)
+- 50g farina d'avena (o fiocchi d'avena tritati)
 - 30g farina 00
-- 1 misurino (25g) proteine in polvere vaniglia
+- 1/2 misurino (15g) proteine in polvere vaniglia
 - 2 uova medie
-- 120ml latte parzialmente scremato
+- 100ml latte parzialmente scremato
 - 1 cucchiaino lievito per dolci
 - 1 pizzico sale
 - 1 cucchiaino estratto vaniglia (opzionale)
 - Olio spray per cottura
-- **Topping**: 1 banana (100g), 15ml sciroppo d'acero, 10g burro di arachidi
+- **Topping**: 1 banana (100g), 1 cucchiaio (15g) sciroppo d'acero
 
 ## Preparazione
 

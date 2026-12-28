@@ -3,14 +3,45 @@
 **Categoria**: Spuntino
 **Difficoltà**: Facile
 **Tempo preparazione**: 10 minuti (+ 30 min frigo)
-**Porzioni**: 10 palline (1 porzione = 3 palline)
+**Porzioni**: 10 palline (1 porzione = 2 palline)
 **Compatibilità**: 🤖 Bimby-ready (PERFETTO per tritare e impastare!)
 
-## Macro per porzione (3 palline)
-- Calorie: 300 kcal
-- Carboidrati: 35g
-- Proteine: 20g
-- Grassi: 13g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Porzione | 277 | 27g | 15g | 11g | 5g |
+| Batch 10 palline (346 g) | 1386 | 136g | 73g | 56g | 23g |
+| 1 pallina (35 g) | 139 | 14g | 7,3g | 5,6g | 2,3g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Energy Balls Proteiche, Porzione</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Energy Balls (batch) | 69 | 277 | 27 | 15 | 11 |
+| **Totale** | | **277** | **27** | **15** | **11** |
+
+</details>
+
+<details><summary>Dettaglio per ingrediente: Energy Balls (batch), Batch 10 palline</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Fiocchi d'avena | 100 | 375 | 60 | 13 | 7 |
+| Proteine in polvere (whey) | 50 | 195 | 3 | 39 | 3 |
+| Burro di arachidi 100% | 60 | 368 | 7,8 | 15 | 30 |
+| Miele | 56 | 184 | 46 | 0,2 | 0 |
+| Gocce di cioccolato fondente | 30 | 159 | 16 | 1,8 | 9 |
+| Semi di chia | 20 | 89 | 1,6 | 3,4 | 6,2 |
+| Latte parzialmente scremato | 30 | 14 | 1,5 | 1,0 | 0,5 |
+| **Totale** | | **1386** | **136** | **73** | **56** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti (Batch 10 palline)
 
@@ -18,7 +49,7 @@
 - 100g fiocchi d'avena
 - 50g proteine in polvere (vaniglia o cioccolato)
 - 60g burro di arachidi o mandorle
-- 40ml miele
+- 40ml (56g) miele
 - 30g gocce di cioccolato fondente
 - 20g semi di chia o lino
 - 30ml latte (per legare se serve)
@@ -38,7 +69,11 @@
 4. Mescolare e impastare **20 sec/vel 4**
 5. Se troppo secco, aggiungere 1 cucchiaio latte e mescolare **10 sec/vel 3**
 6. Trasferire impasto in ciotola
-7. Con mani leggermente umide, formare 10 palline (circa 30g l'una)
+7. Con mani leggermente umide, formare 10 palline (circa 35g l'una)
+
+**Resa**: circa 345g di impasto = 10 palline da circa 35g
+
+**Porzione nel piano**: 2 palline
 8. Riporre in frigo 30 minuti per compattare
 9. Conservare in contenitore ermetico
 
@@ -77,7 +112,7 @@
   - Durano 2 settimane in frigo
   - Congelarne metà (3 mesi)
 - **Porzionamento**:
-  - Mettere 3 palline in sacchetti/contenitori singoli
+  - Mettere 2 palline in sacchetti/contenitori singoli
   - Pronti da afferrare al volo
 - **Consumo**:
   - Snack pre/post workout

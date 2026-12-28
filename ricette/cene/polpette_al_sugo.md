@@ -6,36 +6,59 @@
 **Porzioni**: 1 (4-5 polpette)
 **Compatibilità**: 🤖 Bimby-ready (trita, impasta, cuoce tutto!)
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 600 kcal
-- Carboidrati: 50g
-- Proteine: 28g
-- Grassi: 20g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 604 | 44g | 46g | 25g | 10g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Polpette di Tacchino al Sugo, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Carne macinata di tacchino | 140 | 207 | 0 | 27 | 11 |
+| Pane integrale | 30 | 77 | 14 | 2,7 | 0,9 |
+| Latte parzialmente scremato | 30 | 14 | 1,5 | 1,0 | 0,5 |
+| Uova medie | 45 | 62 | 0,3 | 5,6 | 4,3 |
+| Parmigiano Reggiano | 5 | 19 | 0 | 1,7 | 1,4 |
+| Passata di pomodoro | 250 | 65 | 10 | 3,2 | 0,5 |
+| Cipolle (bianche/dorate/rosse) | 30 | 12 | 2,2 | 0,3 | 0,0 |
+| Olio extravergine d'oliva | 5 | 45 | 0 | 0 | 5 |
+| Zucchine | 150 | 25 | 3 | 2,0 | 0,2 |
+| Pane integrale | 30 | 77 | 14 | 2,7 | 0,9 |
+| **Totale** | | **604** | **44** | **46** | **25** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Polpette**:
-- 120g carne macinata di tacchino
+- 140g carne macinata di tacchino
 - 30g pane integrale raffermo
 - 30ml latte
 - 1 uovo piccolo
-- 15g Parmigiano grattugiato
+- 5g Parmigiano grattugiato
 - 1 spicchio aglio
 - Prezzemolo fresco
 - Sale, pepe, noce moscata
 
 **Sugo**:
 - 250g passata di pomodoro
-- 1/2 cipolla piccola
+- 1/2 cipolla piccola (30g)
 - 1 spicchio aglio
-- 1 cucchiaio olio EVO
+- 1/2 cucchiaio olio EVO (5g)
 - Basilico fresco
 - Origano secco
 - Sale, pepe
 
 **Contorno**:
 - 150g zucchine o melanzane
-- 50g pane integrale (1 fetta grande)
+- 30g pane integrale (1 fetta piccola)
 
 ## Preparazione
 

@@ -6,18 +6,35 @@
 **Porzioni**: 1
 **Compatibilità**: 🍳 Tradizionale
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 650 kcal
-- Carboidrati: 80g
-- Proteine: 30g
-- Grassi: 20g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 512 | 53g | 31g | 18g | 10g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Toast con Uova e Avocado, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Pane integrale | 110 | 283 | 50 | 9,9 | 3,3 |
+| Uova medie | 100 | 138 | 0,7 | 12 | 9,5 |
+| Albume d'uovo | 66 | 32 | 0,5 | 7,3 | 0,1 |
+| Avocado | 30 | 49 | 0,6 | 0,6 | 4,5 |
+| Pomodorini / pomodori freschi | 50 | 10 | 1,5 | 0,5 | 0,1 |
+| **Totale** | | **512** | **53** | **31** | **18** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
-- 100g pane integrale a fette (2-3 fette grandi)
-- 2 uova intere + 1 albume
-- 1/2 avocado maturo (60g)
+- 110g pane integrale a fette (3 fette grandi)
+- 2 uova intere + 2 albumi
+- 1/4 di avocado maturo (30g)
 - 50g pomodorini ciliegino
-- 1 cucchiaino olio EVO
 - Sale, pepe nero
 - Peperoncino in scaglie (opzionale)
 - Paprika affumicata
@@ -30,7 +47,7 @@
 2. **Tostare il pane**: In tostapane o padella antiaderente fino a dorato
 3. **Uova strapazzate**:
    - Sbattere uova e albume in una ciotola con sale e pepe
-   - Scaldare padella antiaderente a fuoco medio con olio
+   - Scaldare padella antiaderente a fuoco medio (senza grassi, o un velo di olio spray)
    - Versare le uova
    - Mescolare delicatamente con spatola 2-3 minuti
    - Togliere dal fuoco quando ancora leggermente cremose (continuano a cuocere)

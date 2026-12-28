@@ -6,16 +6,37 @@
 **Porzioni**: 1
 **Compatibilità**: 🍳 Tradizionale (forno)
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 600 kcal
-- Carboidrati: 50g
-- Proteine: 28g
-- Grassi: 20g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 564 | 50g | 47g | 17g | 12g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Merluzzo al Forno con Verdure, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Filetto di merluzzo | 200 | 153 | 0 | 35 | 1,4 |
+| Pomodorini / pomodori freschi | 150 | 30 | 4,5 | 1,5 | 0,3 |
+| Zucchine | 100 | 16 | 2 | 1,3 | 0,1 |
+| Peperoni | 80 | 23 | 3,6 | 0,8 | 0,2 |
+| Cipolle (bianche/dorate/rosse) | 50 | 19 | 3,8 | 0,6 | 0,1 |
+| Olive nere denocciolate | 20 | 26 | 0,2 | 0,2 | 2,6 |
+| Olio extravergine d'oliva | 10 | 90 | 0 | 0 | 10 |
+| Pane integrale | 80 | 206 | 36 | 7,2 | 2,4 |
+| **Totale** | | **564** | **50** | **47** | **17** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Pesce**:
-- 140g filetto di merluzzo fresco (o nasello, platessa)
+- 200g filetto di merluzzo fresco (o nasello, platessa)
 - Succo di 1/2 limone
 - Sale, pepe bianco
 - Timo fresco o origano
@@ -25,17 +46,17 @@
 - 100g zucchine a rondelle
 - 80g peperoni a listarelle
 - 50g cipolla rossa a fette
-- 10 olive nere denocciolate
+- 6 olive nere denocciolate (20g)
 - 1 spicchio aglio
 - 1 cucchiaio capperi dissalati
 
 **Condimento**:
-- 15ml olio EVO
+- 1 cucchiaio (10g) olio EVO
 - Prezzemolo fresco
 - Peperoncino (opzionale)
 
 **Base carboidrati**:
-- 80g pane integrale (2 fette grandi) o 60g riso/cous cous
+- 80g pane integrale (2 fette) o 45g riso/cous cous (peso crudo)
 
 ## Preparazione
 

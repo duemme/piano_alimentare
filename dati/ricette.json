@@ -1,0 +1,493 @@
+{
+  "_nota": "Dosi per 1 porzione (salvo ricette batch). 'testo' e' la riga esatta della lista ingredienti nel file .md: i test verificano che ci sia, cosi' dosi nel testo e dosi nei calcoli non possono divergere. Conversioni usate: 1 cucchiaio olio = 10 g, 1 cucchiaino olio = 4 g, 15 ml olio = 14 g, 1 cucchiaio miele = 20 g, 1 ml latte/acqua/brodo = 1 g.",
+
+  "porridge_proteico": {
+    "titolo": "Porridge Proteico con Cannella", "titolo_breve": "Porridge", "file": "ricette/colazioni/porridge_proteico.md", "pasto": "colazione",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "avena_fiocchi", "g": 50, "testo": "50g fiocchi d'avena"},
+        {"id": "latte_ps", "g": 200, "testo": "200ml latte parzialmente scremato"},
+        {"id": "acqua", "g": 100, "testo": "100ml acqua"},
+        {"id": "yogurt_greco_0", "g": 200, "testo": "200g yogurt greco 0% grassi"},
+        {"id": "banana", "g": 80, "testo": "1 banana piccola (80g)"},
+        {"id": "mandorle", "g": 10, "testo": "10g mandorle a lamelle"},
+        {"id": "miele", "g": 5, "testo": "5g miele"}
+      ]},
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "avena_fiocchi", "g": 60, "testo": "60g fiocchi d'avena"},
+        {"id": "latte_ps", "g": 250, "testo": "250ml latte parzialmente scremato"},
+        {"id": "acqua", "g": 120, "testo": "120ml acqua"},
+        {"id": "yogurt_greco_0", "g": 150, "testo": "150g yogurt greco 0% grassi"},
+        {"id": "banana", "g": 100, "testo": "1 banana media (100g)"},
+        {"id": "mandorle", "g": 10, "testo": "10g mandorle a lamelle"},
+        {"id": "miele", "g": 5, "testo": "5g miele"}
+      ]}
+    }
+  },
+
+  "pancakes_proteici": {
+    "titolo": "Pancakes Proteici", "titolo_breve": "Pancakes", "file": "ricette/colazioni/pancakes_proteici.md", "pasto": "colazione",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "farina_avena", "g": 50, "testo": "50g farina d'avena"},
+        {"id": "farina_00", "g": 30, "testo": "30g farina 00"},
+        {"id": "proteine_polvere", "g": 15, "testo": "1/2 misurino (15g) proteine in polvere vaniglia"},
+        {"id": "uovo", "g": 100, "testo": "2 uova medie"},
+        {"id": "latte_ps", "g": 100, "testo": "100ml latte parzialmente scremato"},
+        {"id": "banana", "g": 100, "testo": "1 banana (100g)"},
+        {"id": "sciroppo_acero", "g": 15, "testo": "1 cucchiaio (15g) sciroppo d'acero"}
+      ]}
+    }
+  },
+
+  "yogurt_greco_bowl": {
+    "titolo": "Yogurt Greco Bowl Proteico", "titolo_breve": "Yogurt bowl", "file": "ricette/colazioni/yogurt_greco_bowl.md", "pasto": "colazione",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "yogurt_greco_0", "g": 250, "testo": "250g yogurt greco 0% grassi"},
+        {"id": "avena_fiocchi", "g": 40, "testo": "40g fiocchi d'avena"},
+        {"id": "miele", "g": 5, "testo": "5g miele"},
+        {"id": "banana", "g": 80, "testo": "1 banana piccola (80g)"},
+        {"id": "frutti_bosco", "g": 80, "testo": "80g frutti di bosco misti"},
+        {"id": "mandorle", "g": 15, "testo": "15g mandorle a scaglie"},
+        {"id": "semi_chia", "g": 10, "testo": "10g semi di chia"}
+      ]}
+    }
+  },
+
+  "shakshuka_express": {
+    "titolo": "Shakshuka Express", "titolo_breve": "Shakshuka", "file": "ricette/colazioni/shakshuka_express.md", "pasto": "colazione",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "uovo", "g": 100, "testo": "2 uova medie"},
+        {"id": "albume", "g": 66, "testo": "2 albumi"},
+        {"id": "passata_pomodoro", "g": 200, "testo": "200g passata di pomodoro"},
+        {"id": "pane_integrale", "g": 100, "testo": "100g pane integrale (2-3 fette)"},
+        {"id": "peperoni", "g": 80, "testo": "1/2 peperone rosso (80g)"},
+        {"id": "olio_evo", "g": 8, "testo": "1 cucchiaio scarso olio EVO (8g)"}
+      ]}
+    }
+  },
+
+  "toast_uova_avocado": {
+    "titolo": "Toast con Uova e Avocado", "titolo_breve": "Toast uova avocado", "file": "ricette/colazioni/toast_uova_avocado.md", "pasto": "colazione",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "pane_integrale", "g": 110, "testo": "110g pane integrale a fette"},
+        {"id": "uovo", "g": 100, "testo": "2 uova intere"},
+        {"id": "albume", "g": 66, "testo": "2 albumi"},
+        {"id": "avocado", "g": 30, "testo": "1/4 di avocado maturo (30g)"},
+        {"id": "pomodorini", "g": 50, "testo": "50g pomodorini ciliegino"}
+      ]}
+    }
+  },
+
+  "risotto_funghi_porcini": {
+    "titolo": "Risotto ai Funghi Porcini con Pollo", "titolo_breve": "Risotto funghi", "file": "ricette/pranzi/risotto_funghi_porcini.md", "pasto": "pranzo",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "riso_carnaroli", "g": 80, "testo": "80g riso Carnaroli/Arborio"},
+        {"id": "petto_pollo", "g": 140, "testo": "140g petto di pollo a cubetti"},
+        {"id": "porcini_secchi", "g": 20, "testo": "20g funghi porcini secchi"},
+        {"id": "champignon", "g": 50, "testo": "50g funghi champignon freschi"},
+        {"id": "cipolla", "g": 30, "testo": "1/2 cipolla piccola (30g)"},
+        {"id": "brodo_vegetale", "g": 400, "testo": "400ml brodo vegetale caldo"},
+        {"id": "parmigiano", "g": 10, "testo": "10g Parmigiano Reggiano grattugiato"},
+        {"id": "olio_evo", "g": 10, "testo": "1 cucchiaio olio EVO (10g)"}
+      ]}
+    }
+  },
+
+  "pollo_curry_riso": {
+    "titolo": "Pollo al Curry con Riso Basmati", "titolo_breve": "Curry pollo", "file": "ricette/pranzi/pollo_curry_riso.md", "pasto": "pranzo",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "petto_pollo", "g": 140, "testo": "140g petto di pollo a cubetti"},
+        {"id": "cipolla", "g": 40, "testo": "1/2 cipolla media (40g)"},
+        {"id": "pelati", "g": 100, "testo": "100g pomodori pelati"},
+        {"id": "latte_cocco_light", "g": 100, "testo": "100ml latte di cocco light"},
+        {"id": "olio_evo", "g": 5, "testo": "1 cucchiaino abbondante olio EVO (5g)"},
+        {"id": "riso_basmati", "g": 115, "testo": "115g riso basmati"},
+        {"id": "spinaci", "g": 100, "testo": "100g spinaci freschi o fagiolini"}
+      ]}
+    }
+  },
+
+  "burrito_bowl": {
+    "titolo": "Burrito Bowl Proteica", "titolo_breve": "Burrito bowl", "file": "ricette/pranzi/burrito_bowl.md", "pasto": "pranzo",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "riso_basmati", "g": 70, "testo": "70g riso basmati o integrale"},
+        {"id": "fagioli_scatola", "g": 80, "testo": "80g fagioli neri"},
+        {"id": "petto_pollo", "g": 130, "testo": "130g petto di pollo a strisce"},
+        {"id": "mais_scatola", "g": 50, "testo": "50g mais dolce"},
+        {"id": "peperoni", "g": 50, "testo": "50g peperoni misti"},
+        {"id": "pomodorini", "g": 30, "testo": "30g pomodori ciliegino"},
+        {"id": "avocado", "g": 30, "testo": "30g avocado"},
+        {"id": "cipolla", "g": 20, "testo": "20g cipolla rossa"},
+        {"id": "salsa_pomodoro_speziata", "g": 30, "testo": "30g salsa messicana"},
+        {"id": "yogurt_greco_0", "g": 20, "testo": "20g yogurt greco"},
+        {"id": "olio_evo", "g": 5, "testo": "1/2 cucchiaio olio EVO (5g)"}
+      ]}
+    }
+  },
+
+  "insalata_farro_tonno": {
+    "titolo": "Insalata di Farro con Tonno", "titolo_breve": "Insalata farro", "file": "ricette/pranzi/insalata_farro_tonno.md", "pasto": "pranzo",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "farro_perlato", "g": 100, "testo": "100g farro perlato"},
+        {"id": "tonno_naturale", "g": 140, "testo": "140g tonno in scatola al naturale"},
+        {"id": "pomodorini", "g": 100, "testo": "100g pomodorini ciliegino"},
+        {"id": "cetrioli", "g": 80, "testo": "80g cetrioli"},
+        {"id": "mais_scatola", "g": 50, "testo": "50g mais dolce"},
+        {"id": "olive_nere", "g": 20, "testo": "20g olive nere denocciolate"},
+        {"id": "cipolla", "g": 30, "testo": "30g cipolla rossa"},
+        {"id": "rucola", "g": 50, "testo": "50g rucola o spinaci freschi"},
+        {"id": "olio_evo", "g": 5, "testo": "1/2 cucchiaio (5g) olio EVO"},
+        {"id": "senape", "g": 5, "testo": "1 cucchiaino (5g) senape di Digione"}
+      ]}
+    }
+  },
+
+  "pasta_pollo_pomodoro": {
+    "titolo": "Pasta Integrale Pollo e Pomodoro", "titolo_breve": "Pasta pollo", "file": "ricette/pranzi/pasta_pollo_pomodoro.md", "pasto": "pranzo",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "pasta_integrale", "g": 120, "testo": "120g pasta integrale"},
+        {"id": "petto_pollo", "g": 110, "testo": "110g petto di pollo a strisce"},
+        {"id": "olio_evo", "g": 5, "testo": "1/2 cucchiaio olio EVO (5g) per il pollo"},
+        {"id": "passata_pomodoro", "g": 200, "testo": "200g passata di pomodoro o pelati"},
+        {"id": "olio_evo", "g": 10, "testo": "1 cucchiaio olio EVO (10g) per il sugo"},
+        {"id": "parmigiano", "g": 15, "testo": "15g Parmigiano Reggiano grattugiato"},
+        {"id": "zucchine", "g": 100, "testo": "100g zucchine o melanzane grigliate"}
+      ]}
+    }
+  },
+
+  "poke_bowl_salmone": {
+    "titolo": "Poké Bowl con Salmone", "titolo_breve": "Poké bowl", "file": "ricette/pranzi/poke_bowl_salmone.md", "pasto": "pranzo",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "riso_basmati", "g": 120, "testo": "120g riso basmati o sushi"},
+        {"id": "salmone", "g": 120, "testo": "120g salmone fresco"},
+        {"id": "edamame", "g": 50, "testo": "50g edamame sgusciati"},
+        {"id": "cetrioli", "g": 50, "testo": "50g cetriolo"},
+        {"id": "carote", "g": 50, "testo": "50g carote"},
+        {"id": "cavolo_rosso", "g": 20, "testo": "20g cavolo rosso"},
+        {"id": "wakame", "g": 10, "testo": "10g alghe wakame reidratate"},
+        {"id": "salsa_soia", "g": 17, "testo": "15ml salsa di soia"},
+        {"id": "semi_sesamo", "g": 3, "testo": "1 cucchiaino (3g) semi di sesamo"},
+        {"id": "cipollotto", "g": 15, "testo": "1 cipollotto fresco"}
+      ]}
+    }
+  },
+
+  "buddha_bowl_ceci": {
+    "titolo": "Buddha Bowl con Ceci Speziati", "titolo_breve": "Buddha bowl", "file": "ricette/pranzi/buddha_bowl_ceci.md", "pasto": "pranzo",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "quinoa", "g": 40, "testo": "40g quinoa (secca)"},
+        {"id": "ceci_scatola", "g": 150, "testo": "150g ceci cotti in scatola"},
+        {"id": "uovo", "g": 50, "testo": "1 uovo sodo"},
+        {"id": "olio_evo", "g": 5, "testo": "1 cucchiaino (5g) olio EVO"},
+        {"id": "patate_dolci", "g": 100, "testo": "100g patate dolci a cubetti"},
+        {"id": "broccoli", "g": 80, "testo": "80g broccoli o cavolfiore"},
+        {"id": "spinaci", "g": 50, "testo": "50g cavolo riccio o spinaci"},
+        {"id": "carote", "g": 50, "testo": "50g carote julienne"},
+        {"id": "tahini", "g": 5, "testo": "1 cucchiaino (5g) tahini"},
+        {"id": "yogurt_greco_0", "g": 100, "testo": "100g yogurt greco 0% grassi"},
+        {"id": "semi_zucca", "g": 5, "testo": "5g semi di zucca"}
+      ]}
+    }
+  },
+
+  "frittata_verdure": {
+    "titolo": "Frittata di Verdure con Patate", "titolo_breve": "Frittata", "file": "ricette/cene/frittata_verdure.md", "pasto": "cena",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "uovo", "g": 100, "testo": "2 uova intere"},
+        {"id": "albume", "g": 132, "testo": "4 albumi"},
+        {"id": "parmigiano", "g": 10, "testo": "10g Parmigiano Reggiano grattugiato"},
+        {"id": "patate", "g": 100, "testo": "100g patate a cubetti piccoli"},
+        {"id": "zucchine", "g": 80, "testo": "80g zucchine a dadini"},
+        {"id": "peperoni", "g": 60, "testo": "60g peperoni misti"},
+        {"id": "cipolla", "g": 40, "testo": "40g cipolla tritata"},
+        {"id": "spinaci", "g": 50, "testo": "50g spinaci freschi"},
+        {"id": "olio_evo", "g": 10, "testo": "1 cucchiaio olio EVO (10g)"},
+        {"id": "pane_integrale", "g": 50, "testo": "50g pane integrale (1 fetta grande)"}
+      ]}
+    }
+  },
+
+  "polpette_al_sugo": {
+    "titolo": "Polpette di Tacchino al Sugo", "titolo_breve": "Polpette", "file": "ricette/cene/polpette_al_sugo.md", "pasto": "cena",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "tacchino_macinato", "g": 140, "testo": "140g carne macinata di tacchino"},
+        {"id": "pane_integrale", "g": 30, "testo": "30g pane integrale raffermo"},
+        {"id": "latte_ps", "g": 30, "testo": "30ml latte"},
+        {"id": "uovo", "g": 45, "testo": "1 uovo piccolo"},
+        {"id": "parmigiano", "g": 5, "testo": "5g Parmigiano grattugiato"},
+        {"id": "passata_pomodoro", "g": 250, "testo": "250g passata di pomodoro"},
+        {"id": "cipolla", "g": 30, "testo": "1/2 cipolla piccola (30g)"},
+        {"id": "olio_evo", "g": 5, "testo": "1/2 cucchiaio olio EVO (5g)"},
+        {"id": "zucchine", "g": 150, "testo": "150g zucchine o melanzane"},
+        {"id": "pane_integrale", "g": 30, "testo": "30g pane integrale (1 fetta piccola)"}
+      ]}
+    }
+  },
+
+  "merluzzo_forno_verdure": {
+    "titolo": "Merluzzo al Forno con Verdure", "titolo_breve": "Merluzzo", "file": "ricette/cene/merluzzo_forno_verdure.md", "pasto": "cena",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "merluzzo", "g": 200, "testo": "200g filetto di merluzzo fresco"},
+        {"id": "pomodorini", "g": 150, "testo": "150g pomodorini ciliegino"},
+        {"id": "zucchine", "g": 100, "testo": "100g zucchine a rondelle"},
+        {"id": "peperoni", "g": 80, "testo": "80g peperoni a listarelle"},
+        {"id": "cipolla", "g": 50, "testo": "50g cipolla rossa a fette"},
+        {"id": "olive_nere", "g": 20, "testo": "6 olive nere denocciolate (20g)"},
+        {"id": "olio_evo", "g": 10, "testo": "1 cucchiaio (10g) olio EVO"},
+        {"id": "pane_integrale", "g": 80, "testo": "80g pane integrale (2 fette)"}
+      ]}
+    }
+  },
+
+  "salmone_forno_patate": {
+    "titolo": "Salmone al Forno con Patate Dolci", "titolo_breve": "Salmone forno", "file": "ricette/cene/salmone_forno_patate.md", "pasto": "cena",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "salmone", "g": 150, "testo": "150g filetto di salmone fresco"},
+        {"id": "patate_dolci", "g": 250, "testo": "250g patate dolci"},
+        {"id": "olio_evo", "g": 5, "testo": "1/2 cucchiaio olio EVO (5g)"},
+        {"id": "broccoli", "g": 150, "testo": "150g broccoli o asparagi"}
+      ]}
+    }
+  },
+
+  "chili_con_carne": {
+    "titolo": "Chili con Carne e Fagioli", "titolo_breve": "Chili", "file": "ricette/cene/chili_con_carne.md", "pasto": "cena",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "manzo_macinato_90", "g": 110, "testo": "110g carne macinata di manzo (90% magra)"},
+        {"id": "fagioli_scatola", "g": 120, "testo": "120g fagioli rossi in scatola (scolati)"},
+        {"id": "pelati", "g": 150, "testo": "150g pomodori pelati"},
+        {"id": "mais_scatola", "g": 50, "testo": "50g mais dolce"},
+        {"id": "cipolla", "g": 40, "testo": "1/2 cipolla media (40g)"},
+        {"id": "peperoni", "g": 60, "testo": "1/2 peperone rosso (60g)"},
+        {"id": "cacao_amaro", "g": 1, "testo": "1/2 cucchiaino (1g) cacao amaro in polvere"},
+        {"id": "brodo_vegetale", "g": 100, "testo": "100ml brodo di carne o vegetale"},
+        {"id": "concentrato_pomodoro", "g": 5, "testo": "1 cucchiaino (5g) concentrato di pomodoro"},
+        {"id": "riso_basmati", "g": 60, "testo": "60g riso basmati crudo"}
+      ]}
+    }
+  },
+
+  "pollo_teriyaki_verdure": {
+    "titolo": "Pollo Teriyaki con Verdure", "titolo_breve": "Teriyaki", "file": "ricette/cene/pollo_teriyaki_verdure.md", "pasto": "cena",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "petto_pollo", "g": 110, "testo": "110g petto di pollo a strisce"},
+        {"id": "olio_sesamo", "g": 15, "testo": "1 cucchiaio abbondante (15g) olio di sesamo"},
+        {"id": "salsa_soia", "g": 34, "testo": "30ml salsa di soia"},
+        {"id": "mirin", "g": 17, "testo": "15ml mirin"},
+        {"id": "miele", "g": 10, "testo": "2 cucchiaini (10g) miele"},
+        {"id": "amido_mais", "g": 3, "testo": "1 cucchiaino (3g) amido di mais"},
+        {"id": "broccoli", "g": 80, "testo": "80g broccoli a cimette"},
+        {"id": "peperoni", "g": 60, "testo": "60g peperoni misti"},
+        {"id": "carote", "g": 50, "testo": "50g carote julienne"},
+        {"id": "cipolla", "g": 40, "testo": "40g cipolla"},
+        {"id": "riso_basmati", "g": 70, "testo": "70g riso basmati"}
+      ]}
+    }
+  },
+
+  "tacos_pollo": {
+    "titolo": "Tacos di Pollo Speziato", "titolo_breve": "Tacos", "file": "ricette/cene/tacos_pollo.md", "pasto": "cena",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "petto_pollo", "g": 110, "testo": "110g petto di pollo a strisce"},
+        {"id": "olio_evo", "g": 5, "testo": "1/2 cucchiaio olio EVO (5g)"},
+        {"id": "tortillas_integrali", "g": 95, "testo": "4 tortillas integrali di grano (95g totale)"},
+        {"id": "lattuga", "g": 50, "testo": "50g lattuga iceberg sminuzzata"},
+        {"id": "pomodorini", "g": 50, "testo": "50g pomodori a cubetti"},
+        {"id": "cipolla", "g": 30, "testo": "30g cipolla rossa tritata"},
+        {"id": "avocado", "g": 20, "testo": "20g avocado a fette"},
+        {"id": "mais_scatola", "g": 20, "testo": "20g mais dolce"},
+        {"id": "yogurt_greco_0", "g": 30, "testo": "30g yogurt greco"}
+      ]}
+    }
+  },
+
+  "hummus_batch": {
+    "titolo": "Hummus (batch settimanale)", "titolo_breve": "Hummus batch", "file": "ricette/spuntini/hummus_homemade.md", "pasto": "batch",
+    "varianti": {
+      "batch": {"etichetta": "Batch intero", "ingredienti": [
+        {"id": "ceci_scatola", "g": 400, "testo": "400g ceci cotti in scatola"},
+        {"id": "tahini", "g": 50, "testo": "50g tahini"},
+        {"id": "succo_limone", "g": 40, "testo": "Succo di 1 limone grande (40g)"},
+        {"id": "acqua", "g": 60, "testo": "60ml acqua fredda"},
+        {"id": "olio_evo", "g": 37, "testo": "40ml (37g) olio EVO"}
+      ]}
+    }
+  },
+
+  "hummus_homemade": {
+    "titolo": "Hummus con Verdure", "titolo_breve": "Hummus", "file": "ricette/spuntini/hummus_homemade.md", "pasto": "spuntino",
+    "varianti": {
+      "unica": {"etichetta": "Porzione", "ingredienti": [
+        {"ricetta": "hummus_batch", "g": 50, "testo": "50g hummus homemade"},
+        {"id": "verdure_crude_miste", "g": 100, "testo": "100g bastoncini di verdure crude miste"},
+        {"id": "crackers_integrali", "g": 20, "testo": "20g crackers integrali o pane pita"},
+        {"id": "uovo", "g": 50, "testo": "1 uovo sodo"}
+      ]}
+    }
+  },
+
+  "energy_balls_batch": {
+    "titolo": "Energy Balls (batch)", "titolo_breve": "Energy balls batch", "file": "ricette/spuntini/energy_balls.md", "pasto": "batch", "pezzi": 10,
+    "varianti": {
+      "batch": {"etichetta": "Batch 10 palline", "ingredienti": [
+        {"id": "avena_fiocchi", "g": 100, "testo": "100g fiocchi d'avena"},
+        {"id": "proteine_polvere", "g": 50, "testo": "50g proteine in polvere"},
+        {"id": "burro_arachidi", "g": 60, "testo": "60g burro di arachidi o mandorle"},
+        {"id": "miele", "g": 56, "testo": "40ml (56g) miele"},
+        {"id": "cioccolato_gocce", "g": 30, "testo": "30g gocce di cioccolato fondente"},
+        {"id": "semi_chia", "g": 20, "testo": "20g semi di chia o lino"},
+        {"id": "latte_ps", "g": 30, "testo": "30ml latte"}
+      ]}
+    }
+  },
+
+  "energy_balls": {
+    "titolo": "Energy Balls Proteiche", "titolo_breve": "Energy balls", "file": "ricette/spuntini/energy_balls.md", "pasto": "spuntino",
+    "varianti": {
+      "unica": {"etichetta": "Porzione", "ingredienti": [
+        {"ricetta": "energy_balls_batch", "pezzi": 2, "testo": "2 palline"}
+      ]}
+    }
+  },
+
+  "frutta_fresca_secca": {
+    "titolo": "Frutta Fresca con Frutta Secca", "titolo_breve": "Frutta e frutta secca", "file": "ricette/spuntini/frutta_fresca_secca.md", "pasto": "spuntino",
+    "varianti": {
+      "mela_mandorle_yogurt": {"etichetta": "Mela + mandorle + yogurt", "ingredienti": [
+        {"id": "mela", "g": 150, "testo": "150g mela"},
+        {"id": "mandorle", "g": 15, "testo": "15g mandorle"},
+        {"id": "yogurt_greco_0", "g": 150, "testo": "150g yogurt greco 0%"}
+      ]},
+      "banana_noci_bresaola": {"etichetta": "Banana + noci + bresaola", "ingredienti": [
+        {"id": "banana", "g": 100, "testo": "100g banana"},
+        {"id": "noci", "g": 10, "testo": "10g noci"},
+        {"id": "bresaola", "g": 50, "testo": "50g bresaola"}
+      ]},
+      "bosco_nocciole_yogurt": {"etichetta": "Frutti di bosco + nocciole + yogurt", "ingredienti": [
+        {"id": "frutti_bosco", "g": 150, "testo": "150g frutti di bosco"},
+        {"id": "nocciole", "g": 10, "testo": "10g nocciole"},
+        {"id": "yogurt_greco_0", "g": 150, "testo": "150g yogurt greco 0%"}
+      ]},
+      "mela_yogurt": {"etichetta": "Mela + yogurt (leggero)", "ingredienti": [
+        {"id": "mela", "g": 150, "testo": "150g mela"},
+        {"id": "yogurt_greco_0", "g": 150, "testo": "150g yogurt greco 0%"}
+      ]}
+    }
+  },
+
+  "pane_burro_arachidi": {
+    "titolo": "Pane con Burro di Arachidi e Banana", "titolo_breve": "Pane e burro arachidi", "file": "ricette/spuntini/pane_burro_arachidi.md", "pasto": "spuntino",
+    "varianti": {
+      "unica": {"etichetta": "Porzione", "ingredienti": [
+        {"id": "pane_integrale", "g": 60, "testo": "60g pane integrale (2 fette medie)"},
+        {"id": "burro_arachidi", "g": 20, "testo": "20g burro di arachidi naturale"},
+        {"id": "banana", "g": 80, "testo": "1 banana piccola (80g)"}
+      ]}
+    }
+  },
+
+  "smoothie_proteico": {
+    "titolo": "Smoothie Proteico", "titolo_breve": "Smoothie", "file": "ricette/spuntini/smoothie_proteico.md", "pasto": "spuntino",
+    "varianti": {
+      "berry_blast": {"etichetta": "Berry Blast", "ingredienti": [
+        {"id": "frutti_bosco", "g": 150, "testo": "150g frutti di bosco misti"},
+        {"id": "banana", "g": 80, "testo": "1 banana piccola (80g)"},
+        {"id": "latte_ps", "g": 150, "testo": "150ml latte parzialmente scremato"},
+        {"id": "proteine_polvere", "g": 15, "testo": "1/2 misurino (15g) proteine in polvere vaniglia"},
+        {"id": "semi_chia", "g": 5, "testo": "5g semi di chia"}
+      ]},
+      "green_power": {"etichetta": "Green Power", "ingredienti": [
+        {"id": "banana", "g": 120, "testo": "1 banana grande (120g)"},
+        {"id": "spinaci", "g": 50, "testo": "50g spinaci freschi"},
+        {"id": "mela", "g": 60, "testo": "1/2 mela verde (60g)"},
+        {"id": "latte_ps", "g": 150, "testo": "150ml latte parzialmente scremato"},
+        {"id": "proteine_polvere", "g": 25, "testo": "1 misurino (25g) proteine in polvere vaniglia"},
+        {"id": "semi_lino", "g": 5, "testo": "5g semi di lino"}
+      ]},
+      "chocolate_peanut": {"etichetta": "Chocolate Peanut", "ingredienti": [
+        {"id": "banana", "g": 80, "testo": "1 banana piccola (80g)"},
+        {"id": "latte_ps", "g": 200, "testo": "200ml latte parzialmente scremato"},
+        {"id": "proteine_polvere", "g": 15, "testo": "1/2 misurino (15g) proteine in polvere cioccolato"},
+        {"id": "burro_arachidi", "g": 10, "testo": "10g burro di arachidi"},
+        {"id": "cacao_amaro", "g": 10, "testo": "10g cacao amaro in polvere"},
+        {"id": "miele", "g": 7, "testo": "1 cucchiaino (7g) miele"}
+      ]}
+    }
+  },
+
+  "overnight_oats": {
+    "titolo": "Overnight Oats Yogurt e Frutti di Bosco", "titolo_breve": "Overnight oats", "file": "ricette/colazioni/overnight_oats.md", "pasto": "colazione",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "avena_fiocchi", "g": 50, "testo": "50g fiocchi d'avena"},
+        {"id": "latte_ps", "g": 100, "testo": "100ml latte parzialmente scremato"},
+        {"id": "yogurt_greco_0", "g": 200, "testo": "200g yogurt greco 0% grassi"},
+        {"id": "semi_chia", "g": 10, "testo": "10g semi di chia"},
+        {"id": "frutti_bosco", "g": 100, "testo": "100g frutti di bosco"},
+        {"id": "miele", "g": 10, "testo": "10g miele"},
+        {"id": "mandorle", "g": 15, "testo": "15g mandorle a lamelle"}
+      ]}
+    }
+  },
+
+  "cous_cous_pollo_verdure": {
+    "titolo": "Cous Cous con Pollo e Verdure", "titolo_breve": "Cous cous pollo", "file": "ricette/pranzi/cous_cous_pollo_verdure.md", "pasto": "pranzo",
+    "varianti": {
+      "allenamento": {"etichetta": "Giorno Allenamento", "ingredienti": [
+        {"id": "cous_cous", "g": 150, "testo": "150g cous cous"},
+        {"id": "petto_pollo", "g": 120, "testo": "120g petto di pollo a cubetti"},
+        {"id": "zucchine", "g": 150, "testo": "150g zucchine a dadini"},
+        {"id": "peperoni", "g": 100, "testo": "100g peperoni a dadini"},
+        {"id": "pomodorini", "g": 100, "testo": "100g pomodorini"},
+        {"id": "olio_evo", "g": 15, "testo": "1 cucchiaio abbondante olio EVO (15g)"}
+      ]}
+    }
+  },
+
+  "fagioli_tonno": {
+    "titolo": "Fagioli e Tonno con Cipolla Rossa", "titolo_breve": "Fagioli e tonno", "file": "ricette/cene/fagioli_tonno.md", "pasto": "cena",
+    "varianti": {
+      "riposo": {"etichetta": "Giorno Riposo", "ingredienti": [
+        {"id": "fagioli_scatola", "g": 200, "testo": "200g fagioli cannellini in scatola (scolati)"},
+        {"id": "tonno_naturale", "g": 100, "testo": "100g tonno al naturale (sgocciolato)"},
+        {"id": "cipolla", "g": 50, "testo": "50g cipolla rossa"},
+        {"id": "pomodorini", "g": 150, "testo": "150g pomodorini"},
+        {"id": "rucola", "g": 30, "testo": "30g rucola"},
+        {"id": "olio_evo", "g": 15, "testo": "1 cucchiaio abbondante olio EVO (15g)"},
+        {"id": "pane_integrale", "g": 30, "testo": "30g pane integrale (1 fetta piccola)"}
+      ]}
+    }
+  },
+
+  "ricotta_miele_frutti": {
+    "titolo": "Ricotta, Miele e Frutti di Bosco", "titolo_breve": "Ricotta e frutti", "file": "ricette/spuntini/ricotta_miele_frutti.md", "pasto": "spuntino",
+    "varianti": {
+      "unica": {"etichetta": "Porzione", "ingredienti": [
+        {"id": "ricotta", "g": 50, "testo": "50g ricotta vaccina"},
+        {"id": "yogurt_greco_0", "g": 100, "testo": "100g yogurt greco 0% grassi"},
+        {"id": "frutti_bosco", "g": 100, "testo": "100g frutti di bosco"},
+        {"id": "miele", "g": 10, "testo": "10g miele"},
+        {"id": "noci", "g": 5, "testo": "5g noci"}
+      ]}
+    }
+  }
+}

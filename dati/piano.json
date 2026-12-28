@@ -1,0 +1,177 @@
+{
+  "_nota": "Obiettivi giornalieri e pasti di due settimane tipo (A e B) da alternare. 'tolleranza' e' lo scarto massimo ammesso tra il totale calcolato di un giorno e il suo obiettivo (verificato dai test). La domenica ha un pasto libero: il suo budget e' l'obiettivo del giorno meno gli altri pasti. Obiettivi: deficit moderato per dimagrimento con allenamento 3 volte a settimana; proteine circa 1,7 g per kg di peso obiettivo.",
+  "obiettivi": {
+    "riposo": {"etichetta": "Riposo", "kcal": 2300, "c": 235, "p": 160, "g": 75},
+    "allenamento": {"etichetta": "Allenamento", "kcal": 2600, "c": 315, "p": 160, "g": 70}
+  },
+  "tolleranza": {"kcal": 60, "c": 15, "p": 8, "g": 6},
+  "budget_pasto_libero": {"min": 750, "max": 1100},
+  "settimane": [
+    {
+      "id": "A",
+      "nome": "Settimana A",
+      "giorni": [
+        {
+          "giorno": "Lunedì",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "porridge_proteico", "variante": "riposo", "nota": "Bimby 8 min"},
+            {"pasto": "Spuntino Mattina", "ricetta": "frutta_fresca_secca", "variante": "mela_mandorle_yogurt", "nota": "Zero prep"},
+            {"pasto": "Pranzo", "ricetta": "risotto_funghi_porcini", "variante": "riposo", "nota": "Bimby perfetto per risotto"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "hummus_homemade", "variante": "unica", "nota": "Dal batch Bimby della domenica"},
+            {"pasto": "Cena", "ricetta": "frittata_verdure", "variante": "riposo", "nota": "Semplice e veloce"}
+          ]
+        },
+        {
+          "giorno": "Martedì",
+          "tipo": "allenamento",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "pancakes_proteici", "variante": "allenamento", "nota": "Impasto Bimby veloce"},
+            {"pasto": "Spuntino Mattina", "ricetta": "pane_burro_arachidi", "variante": "unica", "nota": "Pre-workout"},
+            {"pasto": "Pranzo", "ricetta": "pollo_curry_riso", "variante": "allenamento", "nota": "Bimby tutto automatico"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "smoothie_proteico", "variante": "berry_blast", "nota": "Post-workout"},
+            {"pasto": "Cena", "ricetta": "salmone_forno_patate", "variante": "allenamento", "nota": "Forno, 25 min"}
+          ]
+        },
+        {
+          "giorno": "Mercoledì",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "yogurt_greco_bowl", "variante": "riposo", "nota": "Pronta in 5 min"},
+            {"pasto": "Spuntino Mattina", "ricetta": "energy_balls", "variante": "unica", "nota": "Dal batch Bimby della domenica"},
+            {"pasto": "Pranzo", "ricetta": "burrito_bowl", "variante": "riposo", "nota": "Riso e fagioli insieme nel Bimby"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "banana_noci_bresaola", "nota": "Zero prep"},
+            {"pasto": "Cena", "ricetta": "polpette_al_sugo", "variante": "riposo", "nota": "Bimby trita, impasta, cuoce"}
+          ]
+        },
+        {
+          "giorno": "Giovedì",
+          "tipo": "allenamento",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "toast_uova_avocado", "variante": "allenamento", "nota": "Classico e veloce"},
+            {"pasto": "Spuntino Mattina", "ricetta": "smoothie_proteico", "variante": "green_power", "nota": "Spinaci + banana"},
+            {"pasto": "Pranzo", "ricetta": "poke_bowl_salmone", "variante": "allenamento", "nota": "Riso e salmone a vapore nel Bimby"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "hummus_homemade", "variante": "unica", "nota": "Dal batch settimanale"},
+            {"pasto": "Cena", "ricetta": "chili_con_carne", "variante": "allenamento", "nota": "Top per il meal prep"}
+          ]
+        },
+        {
+          "giorno": "Venerdì",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "shakshuka_express", "variante": "riposo", "nota": "Bimby o padella"},
+            {"pasto": "Spuntino Mattina", "ricetta": "ricotta_miele_frutti", "variante": "unica", "nota": "2 min"},
+            {"pasto": "Pranzo", "ricetta": "insalata_farro_tonno", "variante": "riposo", "nota": "Farro nel Bimby"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "energy_balls", "variante": "unica", "nota": "Dal batch"},
+            {"pasto": "Cena", "ricetta": "merluzzo_forno_verdure", "variante": "riposo", "nota": "Leggera"}
+          ]
+        },
+        {
+          "giorno": "Sabato",
+          "tipo": "allenamento",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "porridge_proteico", "variante": "allenamento", "nota": "Versione allenamento"},
+            {"pasto": "Spuntino Mattina", "ricetta": "smoothie_proteico", "variante": "chocolate_peanut", "nota": "Goloso e nutriente"},
+            {"pasto": "Pranzo", "ricetta": "pasta_pollo_pomodoro", "variante": "allenamento", "nota": "Classico italiano"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "bosco_nocciole_yogurt", "nota": "Zero prep"},
+            {"pasto": "Cena", "ricetta": "pollo_teriyaki_verdure", "variante": "allenamento", "nota": "Asiatico veloce"}
+          ]
+        },
+        {
+          "giorno": "Domenica",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "yogurt_greco_bowl", "variante": "riposo", "nota": "Pronta in 5 min"},
+            {"pasto": "Spuntino Mattina", "ricetta": "frutta_fresca_secca", "variante": "mela_yogurt", "nota": "Leggero, prima del pasto libero"},
+            {"pasto": "Pranzo", "libero": true, "nota": "Pasto libero: pizza, pranzo fuori, quello che vuoi"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "bosco_nocciole_yogurt", "nota": "Zero prep"},
+            {"pasto": "Cena", "ricetta": "fagioli_tonno", "variante": "riposo", "nota": "5 min, dopo il meal prep"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "nome": "Settimana B",
+      "giorni": [
+        {
+          "giorno": "Lunedì",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "porridge_proteico", "variante": "riposo", "nota": "Bimby 8 min"},
+            {"pasto": "Spuntino Mattina", "ricetta": "frutta_fresca_secca", "variante": "banana_noci_bresaola", "nota": "Zero prep"},
+            {"pasto": "Pranzo", "ricetta": "buddha_bowl_ceci", "variante": "riposo", "nota": "Quinoa Bimby, ceci al forno"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "hummus_homemade", "variante": "unica", "nota": "Dal batch della domenica"},
+            {"pasto": "Cena", "ricetta": "merluzzo_forno_verdure", "variante": "riposo", "nota": "Forno, 20 min"}
+          ]
+        },
+        {
+          "giorno": "Martedì",
+          "tipo": "allenamento",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "toast_uova_avocado", "variante": "allenamento", "nota": "Classico e veloce"},
+            {"pasto": "Spuntino Mattina", "ricetta": "smoothie_proteico", "variante": "chocolate_peanut", "nota": "Pre-workout"},
+            {"pasto": "Pranzo", "ricetta": "cous_cous_pollo_verdure", "variante": "allenamento", "nota": "15 min, una padella"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "bosco_nocciole_yogurt", "nota": "Post-workout"},
+            {"pasto": "Cena", "ricetta": "chili_con_carne", "variante": "allenamento", "nota": "Dal meal prep"}
+          ]
+        },
+        {
+          "giorno": "Mercoledì",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "shakshuka_express", "variante": "riposo", "nota": "Bimby o padella"},
+            {"pasto": "Spuntino Mattina", "ricetta": "ricotta_miele_frutti", "variante": "unica", "nota": "2 min"},
+            {"pasto": "Pranzo", "ricetta": "insalata_farro_tonno", "variante": "riposo", "nota": "Farro dal meal prep"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "mela_mandorle_yogurt", "nota": "Zero prep"},
+            {"pasto": "Cena", "ricetta": "polpette_al_sugo", "variante": "riposo", "nota": "Dal meal prep"}
+          ]
+        },
+        {
+          "giorno": "Giovedì",
+          "tipo": "allenamento",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "pancakes_proteici", "variante": "allenamento", "nota": "Impasto Bimby veloce"},
+            {"pasto": "Spuntino Mattina", "ricetta": "pane_burro_arachidi", "variante": "unica", "nota": "Pre-workout"},
+            {"pasto": "Pranzo", "ricetta": "pasta_pollo_pomodoro", "variante": "allenamento", "nota": "Classico italiano"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "smoothie_proteico", "variante": "berry_blast", "nota": "Post-workout"},
+            {"pasto": "Cena", "ricetta": "tacos_pollo", "variante": "allenamento", "nota": "Messicano veloce"}
+          ]
+        },
+        {
+          "giorno": "Venerdì",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "overnight_oats", "variante": "riposo", "nota": "Preparata la sera prima"},
+            {"pasto": "Spuntino Mattina", "ricetta": "energy_balls", "variante": "unica", "nota": "Dal batch"},
+            {"pasto": "Pranzo", "ricetta": "risotto_funghi_porcini", "variante": "riposo", "nota": "Bimby 20 min"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "mela_mandorle_yogurt", "nota": "Zero prep"},
+            {"pasto": "Cena", "ricetta": "fagioli_tonno", "variante": "riposo", "nota": "5 min, zero fornelli"}
+          ]
+        },
+        {
+          "giorno": "Sabato",
+          "tipo": "allenamento",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "porridge_proteico", "variante": "allenamento", "nota": "Versione allenamento"},
+            {"pasto": "Spuntino Mattina", "ricetta": "smoothie_proteico", "variante": "green_power", "nota": "Spinaci + banana"},
+            {"pasto": "Pranzo", "ricetta": "poke_bowl_salmone", "variante": "allenamento", "nota": "Riso e salmone a vapore nel Bimby"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "bosco_nocciole_yogurt", "nota": "Zero prep"},
+            {"pasto": "Cena", "ricetta": "pollo_teriyaki_verdure", "variante": "allenamento", "nota": "Asiatico veloce"}
+          ]
+        },
+        {
+          "giorno": "Domenica",
+          "tipo": "riposo",
+          "pasti": [
+            {"pasto": "Colazione", "ricetta": "yogurt_greco_bowl", "variante": "riposo", "nota": "Pronta in 5 min"},
+            {"pasto": "Spuntino Mattina", "ricetta": "frutta_fresca_secca", "variante": "mela_yogurt", "nota": "Leggero, prima del pasto libero"},
+            {"pasto": "Pranzo", "libero": true, "nota": "Pasto libero: pizza, pranzo fuori, quello che vuoi"},
+            {"pasto": "Spuntino Pomeriggio", "ricetta": "frutta_fresca_secca", "variante": "bosco_nocciole_yogurt", "nota": "Zero prep"},
+            {"pasto": "Cena", "ricetta": "frittata_verdure", "variante": "riposo", "nota": "Semplice e veloce"}
+          ]
+        }
+      ]
+    }
+  ]
+}
