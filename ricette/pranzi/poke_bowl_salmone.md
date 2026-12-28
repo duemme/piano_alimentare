@@ -6,30 +6,51 @@
 **Porzioni**: 1
 **Compatibilità**: 🤖 Bimby per riso + cottura vapore salmone
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 850 kcal
-- Carboidrati: 130g
-- Proteine: 40g
-- Grassi: 25g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 784 | 104g | 42g | 21g | 7g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Poké Bowl con Salmone, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Riso basmati | 120 | 422 | 94 | 9,6 | 0,7 |
+| Filetto di salmone | 120 | 236 | 0 | 24 | 16 |
+| Edamame sgusciati (surgelati) | 50 | 60 | 2,5 | 5,5 | 2,5 |
+| Cetrioli | 50 | 6 | 1 | 0,3 | 0,1 |
+| Carote | 50 | 20 | 3,5 | 0,5 | 0,1 |
+| Cavolo rosso | 20 | 6 | 1 | 0,3 | 0,0 |
+| Alghe wakame reidratate | 10 | 2 | 0,3 | 0,1 | 0,1 |
+| Salsa di soia | 17 | 9 | 0,9 | 1,4 | 0,0 |
+| Semi di sesamo | 3 | 18 | 0,4 | 0,5 | 1,5 |
+| Cipollotti | 15 | 5 | 0,7 | 0,3 | 0,0 |
+| **Totale** | | **784** | **104** | **42** | **21** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Base**:
 - 120g riso basmati o sushi
-- 150g salmone fresco (NON per sushi crudo - verrà cotto)
+- 120g salmone fresco (NON per sushi crudo - verrà cotto)
 
 **Verdure**:
 - 50g edamame sgusciati (surgelati va bene)
 - 50g cetriolo
 - 50g carote
-- 30g avocado
 - 20g cavolo rosso
 - 10g alghe wakame reidratate (opzionale)
 
 **Condimento**:
 - 15ml salsa di soia
-- 1 cucchiaino olio di sesamo
-- 1 cucchiaino semi di sesamo
+- 1 cucchiaino (3g) semi di sesamo
 - 1 cucchiaino zenzero fresco grattugiato
 - Succo di 1/2 lime
 - 1 cipollotto fresco
@@ -37,15 +58,15 @@
 ## Preparazione
 
 ### 🤖 Metodo Bimby TM31 (Ottimale)
-1. **Riso nel boccale**: 120g riso + 250ml acqua + pizzico sale
-2. Cuocere **12 min/100°C/vel 1**
-3. Nel frattempo: **Prep verdure** (tagliare cetriolo, carote julienne, avocado)
-4. **Mentre riso cuoce**: Mettere salmone nel cestello vapore sopra
-5. Inserire cestello nel boccale con riso ultimi **5-7 minuti di cottura**
+1. **Boccale**: 1 litro d'acqua + pizzico sale; 140g riso nel cestello
+2. Cuocere **14 min/Varoma/vel 4**
+3. Nel frattempo: **Prep verdure** (tagliare cetriolo e carote julienne)
+4. **Mentre riso cuoce**: Mettere il salmone nel Varoma (su carta forno bucherellata)
+5. Posizionare il Varoma sopra il boccale per gli ultimi **8-10 minuti di cottura** (controllare 63°C al cuore)
 6. A fine cottura: riso perfetto + salmone cotto a vapore simultaneamente!
 7. Far raffreddare riso 5 minuti
 8. **Edamame**: Sbollentare 3 min in acqua bollente (o microonde)
-9. **Condimento**: Mescolare soia, olio sesamo, zenzero, lime
+9. **Condimento**: Mescolare soia, zenzero, lime
 10. **Assemblare bowl**: Base riso, disporre salmone a cubetti e verdure a sezioni
 11. Condire con salsa, semi di sesamo, cipollotto
 

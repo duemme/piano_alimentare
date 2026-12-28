@@ -5,13 +5,13 @@
 ---
 
 ## 📋 Indice
-1. [Come Leggere il Piano](#come-leggere-il-piano)
-2. [Struttura delle Ricette](#struttura-delle-ricette)
-3. [Sostituzioni e Flessibilità](#sostituzioni-e-flessibilità)
-4. [Calcolo Macro](#calcolo-macro)
-5. [Meal Prep](#meal-prep)
-6. [Bimby vs Tradizionale](#bimby-vs-tradizionale)
-7. [FAQ](#faq)
+1. [Come Leggere il Piano](#-come-leggere-il-piano)
+2. [Struttura delle Ricette](#-struttura-delle-ricette)
+3. [Sostituzioni e Flessibilità](#-sostituzioni-e-flessibilità)
+4. [Calcolo Macro](#-calcolo-macro)
+5. [Meal Prep](#-meal-prep)
+6. [Bimby vs Tradizionale](#-bimby-vs-tradizionale)
+7. [FAQ](#-faq)
 
 ---
 
@@ -34,15 +34,14 @@
 
 ### Colori Giorni nel Piano
 
-- **🔵 Blu = Giorno di Riposo** (2500 kcal)
-- **🟢 Verde = Giorno di Allenamento** (2650 kcal)
-- **🎉 Domenica = Giornata Libera** (no tracking)
+- **🔵 Blu = Giorno di Riposo** (2300 kcal)
+- **🟢 Verde = Giorno di Allenamento** (2600 kcal)
+- **🎉 Domenica = Riposo con pranzo libero** (la tabella indica il budget di kcal del pasto libero)
 
 ### Formato Macro
-```
-Calorie · Carboidrati · Proteine · Grassi
-800 kcal · 100C · 45P · 30G
-```
+Nelle tabelle trovi sempre quattro colonne: **kcal · C (carboidrati, g) · P (proteine, g) · G (grassi, g)**.
+
+I valori non sono stimati a occhio: sono calcolati dalle dosi di ogni ricetta (vedi [Come vengono calcolati i valori](#come-vengono-calcolati-i-valori)).
 
 ---
 
@@ -57,9 +56,10 @@ Ogni ricetta include:
 - **Porzioni**: Quante porzioni produce
 - **Compatibilità**: 🤖🍳🔄 come sopra
 
-### 2. Macro Nutrizionali
-- Per porzione specifica
+### 2. Valori Nutrizionali
+- Per una porzione, calcolati dalle dosi della ricetta
 - A volte doppia versione (riposo vs allenamento)
+- Tabella apribile con il dettaglio ingrediente per ingrediente
 
 ### 3. Ingredienti
 - Quantità precise in grammi/ml
@@ -209,39 +209,10 @@ Ogni ricetta include:
 
 **Non ti piace una ricetta? Sostituiscila!**
 
-#### Colazioni Intercambiabili
-Tutte le 5 colazioni hanno macro simili:
-- Scegli la tua preferita
-- Ruotala durante la settimana
-- Ripeti quella che ami
+#### Colazioni, Pranzi e Cene Intercambiabili
+La tabella [Sostituzioni Rapide](piano_settimanale.md#sostituzioni-rapide) del piano elenca tutte le ricette di ogni pasto con i loro valori reali, ordinate per calorie.
 
-#### Pranzi Intercambiabili
-
-**Giorni Riposo** (~800 kcal):
-- Risotto Funghi
-- Burrito Bowl
-- Insalata Farro
-- Buddha Bowl (aumentare porzione)
-
-**Giorni Allenamento** (~850 kcal):
-- Curry Pollo
-- Poké Bowl
-- Pasta Pomodoro
-- Burrito Bowl (aumentare carboidrati)
-
-#### Cene Intercambiabili
-
-**Giorni Riposo** (~600 kcal):
-- Frittata
-- Polpette
-- Merluzzo Forno
-- Salmone (ridurre porzione)
-
-**Giorni Allenamento** (~550 kcal):
-- Chili con Carne
-- Pollo Teriyaki
-- Tacos
-- Salmone Forno
+Regola pratica: scambia due ricette dello stesso pasto se le kcal differiscono di meno di 100 e le proteine di meno di 10g. Tutte le ricette compaiono in almeno una delle due settimane tipo (A o B): la tabella delle sostituzioni indica in quali giorni.
 
 #### Spuntini Intercambiabili
 Tutti gli spuntini sono flessibili:
@@ -264,24 +235,31 @@ Tutti gli spuntini sono flessibili:
 
 ### Esempio Pratico
 
-**Ricetta originale**: 120g petto pollo
-- Macro: 30g proteine, 3g grassi, 145 kcal
+**Ricetta originale**: 120g petto di pollo (crudo)
+- Valori: circa 28g proteine, 1,5g grassi, 125 kcal
 
 **Vuoi sostituire con tacchino**:
 - Tacchino ha macro quasi identiche
 - Usa stessa quantità: 120g ✅
 
 **Vuoi sostituire con salmone**:
-- Salmone: 22g prot, 12g grassi per 100g
+- Salmone: circa 20g proteine e 13g grassi per 100g (quasi 10 volte i grassi del pollo)
 - Più grassi! Riduci porzione o riduci grassi altrove nel piatto
+
+### Come Vengono Calcolati i Valori
+- Le dosi di ogni ricetta sono in `dati/ricette.json`, i valori per 100g di ogni alimento in `dati/alimenti.json` (tabelle CREA e USDA)
+- Carboidrati = disponibili, senza fibra, come sulle etichette europee
+- kcal = 4 × carboidrati + 4 × proteine + 9 × grassi + 2 × fibra
+- Spezie, erbe, aglio, sale e succo di limone non sono contati (pochi grammi, calorie trascurabili)
+- Se cambi una dose: modifica la ricetta **e** `dati/ricette.json`, poi esegui `python3 strumenti/genera.py` e `python3 -m unittest discover -s tests` (i test segnalano qualsiasi disallineamento)
 
 ### Tolleranze Accettabili
 
-**Giornaliere**:
-- ±50-100 kcal: OK
-- ±10g carboidrati: OK
-- ±5g proteine: OK
-- ±5g grassi: OK
+**Giornaliere** (le stesse che il piano rispetta, verificate dai test):
+- ±60 kcal
+- ±15g carboidrati
+- ±8g proteine
+- ±6g grassi
 
 **Settimanali**:
 - L'importante è la media settimanale
@@ -488,7 +466,7 @@ A: Usa un calcolatore TDEE online per trovare le tue calorie, poi scala le porzi
 ### Domande Ingredienti
 
 **Q: Non trovo un ingrediente specifico**
-A: Vedi sezione [Sostituzioni](#sostituzioni-e-flessibilità). Quasi tutto è sostituibile!
+A: Vedi sezione [Sostituzioni](#-sostituzioni-e-flessibilità). Quasi tutto è sostituibile!
 
 **Q: Posso usare ingredienti surgelati?**
 A: Sì! Verdure e frutti surgelati vanno benissimo. Stessi nutrienti, più pratici.

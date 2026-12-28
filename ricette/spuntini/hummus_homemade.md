@@ -6,31 +6,63 @@
 **Porzioni**: 1 porzione (da batch settimanale)
 **Compatibilità**: 🤖 Bimby-ready (3 MINUTI per hummus perfetto!)
 
-## Macro per porzione
-- Calorie: 300 kcal
-- Carboidrati: 35g
-- Proteine: 20g
-- Grassi: 13g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Porzione | 275 | 23g | 12g | 13g | 6g |
+| Batch intero (587 g) | 1140 | 67g | 37g | 74g | 29g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Hummus con Verdure, Porzione</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Hummus (batch settimanale) | 50 | 97 | 5,7 | 3,1 | 6,3 |
+| Verdure crude per bastoncini (carote, sedano, finocchio, cetrioli) | 100 | 26 | 4 | 1 | 0,2 |
+| Crackers integrali | 20 | 83 | 13 | 2 | 2 |
+| Uova medie | 50 | 69 | 0,3 | 6,2 | 4,8 |
+| **Totale** | | **275** | **23** | **12** | **13** |
+
+</details>
+
+<details><summary>Dettaglio per ingrediente: Hummus (batch settimanale), Batch intero</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Ceci in scatola (peso scolato) | 400 | 490 | 60 | 28 | 10 |
+| Tahini (pasta di sesamo) | 50 | 304 | 4,5 | 8,5 | 27 |
+| Succo di limone | 40 | 13 | 2,8 | 0,2 | 0,1 |
+| Acqua | 60 | 0 | 0 | 0 | 0 |
+| Olio extravergine d'oliva | 37 | 333 | 0 | 0 | 37 |
+| **Totale** | | **1140** | **67** | **37** | **74** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti Porzione Singola
-- 80g hummus homemade (vedi ricetta batch sotto)
+- 50g hummus homemade (vedi ricetta batch sotto)
 - 100g bastoncini di verdure crude miste:
   - Carote
   - Cetrioli
   - Peperoni
   - Sedano
   - Finocchio
-- 30g crackers integrali o pane pita
+- 20g crackers integrali o pane pita
+- 1 uovo sodo (per le proteine)
 
-## 🤖 RICETTA BATCH HUMMUS BIMBY (10 porzioni)
+## 🤖 RICETTA BATCH HUMMUS BIMBY (circa 12 porzioni)
 
 ### Ingredienti Batch
 - 400g ceci cotti in scatola (scolati e sciacquati)
 - 50g tahini (pasta di sesamo)
 - 2 spicchi aglio
-- Succo di 1 limone grande
+- Succo di 1 limone grande (40g)
 - 60ml acqua fredda
-- 40ml olio EVO
+- 40ml (37g) olio EVO
 - 1 cucchiaino cumino in polvere
 - Sale, paprika
 - Prezzemolo fresco (opzionale)
@@ -47,7 +79,7 @@
 7. Guarnire con paprika, olio EVO, prezzemolo
 8. Conservare in frigo
 
-**Resa**: Circa 500g hummus = 6-7 porzioni da 80g
+**Resa**: circa 590g di hummus = 12 porzioni da 50g (il piano ne usa 2 a settimana, il resto è scorta per spuntini extra)
 **Conservazione**: 5-7 giorni in frigo in contenitore ermetico
 
 ### 🍳 Metodo Tradizionale
@@ -57,7 +89,7 @@
 4. Raschiare i lati e frullare ancora
 
 ## Preparazione Snack Singolo
-1. Prelevare 80g hummus dal batch
+1. Prelevare 50g hummus dal batch
 2. Mettere in ciotolina
 3. Tagliare bastoncini di verdure crude
 4. Servire con crackers

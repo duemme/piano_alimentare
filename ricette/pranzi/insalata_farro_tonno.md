@@ -6,38 +6,59 @@
 **Porzioni**: 1
 **Compatibilità**: 🤖 Bimby per farro + 🍳 Tradizionale
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 800 kcal
-- Carboidrati: 100g
-- Proteine: 45g
-- Grassi: 30g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 672 | 80g | 53g | 13g | 12g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Insalata di Farro con Tonno, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Farro perlato | 100 | 348 | 64 | 14 | 2,5 |
+| Tonno al naturale (sgocciolato) | 140 | 147 | 0 | 34 | 1,4 |
+| Pomodorini / pomodori freschi | 100 | 20 | 3 | 1 | 0,2 |
+| Cetrioli | 80 | 10 | 1,6 | 0,6 | 0,1 |
+| Mais dolce in scatola (scolato) | 50 | 43 | 7,5 | 1,2 | 0,6 |
+| Olive nere denocciolate | 20 | 26 | 0,2 | 0,2 | 2,6 |
+| Cipolle (bianche/dorate/rosse) | 30 | 12 | 2,2 | 0,3 | 0,0 |
+| Rucola | 50 | 14 | 1 | 1,3 | 0,3 |
+| Olio extravergine d'oliva | 5 | 45 | 0 | 0 | 5 |
+| Senape di Digione | 5 | 7 | 0,2 | 0,4 | 0,5 |
+| **Totale** | | **672** | **80** | **53** | **13** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Base**:
 - 100g farro perlato
-- 160g tonno in scatola al naturale (2 scatolette medie, sgocciolato)
+- 140g tonno in scatola al naturale (sgocciolato)
 
 **Verdure**:
 - 100g pomodorini ciliegino
 - 80g cetrioli
 - 50g mais dolce
-- 40g olive nere denocciolate
+- 20g olive nere denocciolate
 - 30g cipolla rossa
 - 50g rucola o spinaci freschi
 - Basilico fresco
 
 **Condimento**:
-- 15ml olio EVO
+- 1/2 cucchiaio (5g) olio EVO
 - Succo di 1/2 limone
-- 1 cucchiaino senape di Digione
+- 1 cucchiaino (5g) senape di Digione
 - 1 spicchio aglio (opzionale)
 - Origano secco
 - Sale, pepe
 
 **Extra**:
-- 30g feta sbriciolata (opzionale)
-- 10g pinoli tostati
 
 ## Preparazione
 
@@ -62,7 +83,7 @@
 **Assemblare**:
 13. Farro raffreddato + tonno sbriciolato + tutte le verdure
 14. Versare condimento, mescolare bene
-15. Aggiungere rucola, basilico, feta, pinoli
+15. Aggiungere rucola e basilico
 16. Mescolare delicatamente
 17. Servire a temperatura ambiente o fredda
 

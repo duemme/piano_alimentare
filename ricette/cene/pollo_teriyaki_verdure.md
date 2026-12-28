@@ -6,25 +6,49 @@
 **Porzioni**: 1
 **Compatibilità**: 🍳 Tradizionale (wok/padella ideale)
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 550 kcal
-- Carboidrati: 72g
-- Proteine: 20g
-- Grassi: 17g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 665 | 86g | 38g | 17g | 6g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Pollo Teriyaki con Verdure, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Petto di pollo | 110 | 113 | 0 | 25 | 1,3 |
+| Olio di sesamo | 15 | 135 | 0 | 0 | 15 |
+| Salsa di soia | 34 | 18 | 1,7 | 2,7 | 0,0 |
+| Mirin | 17 | 31 | 7,7 | 0,0 | 0 |
+| Miele | 10 | 33 | 8,2 | 0,0 | 0 |
+| Amido di mais (maizena) | 3 | 11 | 2,6 | 0,0 | 0,0 |
+| Broccoli | 80 | 26 | 2,4 | 2,4 | 0,3 |
+| Peperoni | 60 | 17 | 2,7 | 0,6 | 0,2 |
+| Carote | 50 | 20 | 3,5 | 0,5 | 0,1 |
+| Cipolle (bianche/dorate/rosse) | 40 | 15 | 3 | 0,4 | 0,0 |
+| Riso basmati | 70 | 246 | 55 | 5,6 | 0,4 |
+| **Totale** | | **665** | **86** | **38** | **17** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Pollo**:
-- 100g petto di pollo a strisce
-- 1 cucchiaio olio di sesamo (o EVO)
+- 110g petto di pollo a strisce
+- 1 cucchiaio abbondante (15g) olio di sesamo (o EVO)
 
 **Salsa Teriyaki Homemade**:
 - 30ml salsa di soia
 - 15ml mirin (o 10ml aceto di riso + 5ml acqua + 1 cucchiaino zucchero)
-- 1 cucchiaio miele
+- 2 cucchiaini (10g) miele
 - 1 spicchio aglio tritato
 - 1 cucchiaino zenzero fresco grattugiato
-- 1 cucchiaino amido di mais
+- 1 cucchiaino (3g) amido di mais
 - 30ml acqua
 
 **Verdure**:
@@ -32,11 +56,10 @@
 - 60g peperoni misti
 - 50g carote julienne
 - 40g cipolla
-- 30g edamame (opzionale)
 - Cipollotto per guarnire
 
 **Base carboidrati**:
-- 80g riso basmati (cotto = 200g circa)
+- 70g riso basmati (circa 225g da cotto)
 - Semi di sesamo per guarnire
 
 ## Preparazione

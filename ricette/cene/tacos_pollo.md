@@ -3,20 +3,42 @@
 **Categoria**: Cena
 **Difficoltà**: Facile
 **Tempo preparazione**: 20 minuti
-**Porzioni**: 1 (3 tacos)
+**Porzioni**: 1 (4 tacos)
 **Compatibilità**: 🔄 Adattabile (Padella tradizionale o Bimby)
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 550 kcal
-- Carboidrati: 72g
-- Proteine: 20g
-- Grassi: 17g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 534 | 53g | 39g | 16g | 9g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Tacos di Pollo Speziato, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Petto di pollo | 110 | 113 | 0 | 25 | 1,3 |
+| Olio extravergine d'oliva | 5 | 45 | 0 | 0 | 5 |
+| Tortillas integrali | 95 | 280 | 44 | 8,5 | 6,6 |
+| Lattuga iceberg/romana | 50 | 7 | 1 | 0,5 | 0,1 |
+| Pomodorini / pomodori freschi | 50 | 10 | 1,5 | 0,5 | 0,1 |
+| Cipolle (bianche/dorate/rosse) | 30 | 12 | 2,2 | 0,3 | 0,0 |
+| Avocado | 20 | 33 | 0,4 | 0,4 | 3 |
+| Mais dolce in scatola (scolato) | 20 | 17 | 3 | 0,5 | 0,2 |
+| Yogurt greco 0% grassi | 30 | 17 | 1,1 | 3 | 0,1 |
+| **Totale** | | **534** | **53** | **39** | **16** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Pollo speziato**:
 - 110g petto di pollo a strisce
-- 1 cucchiaio olio EVO
+- 1/2 cucchiaio olio EVO (5g)
 - 1 cucchiaino cumino
 - 1 cucchiaino paprika affumicata
 - 1/2 cucchiaino peperoncino in polvere
@@ -25,11 +47,11 @@
 - Sale, pepe
 
 **Tortillas e topping**:
-- 3 tortillas integrali di grano (70g totale)
+- 4 tortillas integrali di grano (95g totale)
 - 50g lattuga iceberg sminuzzata
 - 50g pomodori a cubetti
 - 30g cipolla rossa tritata
-- 30g avocado a fette
+- 20g avocado a fette
 - 20g mais dolce
 - 30g yogurt greco (per "panna acida")
 - Succo di lime

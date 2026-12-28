@@ -6,23 +6,43 @@
 **Porzioni**: 1
 **Compatibilità**: 🤖 Bimby-ready (metodo perfetto!)
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 800 kcal
-- Carboidrati: 100g
-- Proteine: 45g
-- Grassi: 30g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 648 | 73g | 50g | 16g | 6g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Risotto ai Funghi Porcini con Pollo, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Riso Carnaroli/Arborio | 80 | 281 | 63 | 5,6 | 0,5 |
+| Petto di pollo | 140 | 144 | 0 | 32 | 1,7 |
+| Funghi porcini secchi | 20 | 53 | 4 | 6 | 0,6 |
+| Funghi champignon freschi | 50 | 10 | 0,4 | 1,5 | 0,1 |
+| Cipolle (bianche/dorate/rosse) | 30 | 12 | 2,2 | 0,3 | 0,0 |
+| Brodo vegetale | 400 | 20 | 2,8 | 1,2 | 0,4 |
+| Parmigiano Reggiano | 10 | 38 | 0 | 3,3 | 2,8 |
+| Olio extravergine d'oliva | 10 | 90 | 0 | 0 | 10 |
+| **Totale** | | **648** | **73** | **50** | **16** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
-- 100g riso Carnaroli/Arborio
-- 120g petto di pollo a cubetti
+- 80g riso Carnaroli/Arborio
+- 140g petto di pollo a cubetti
 - 20g funghi porcini secchi
 - 50g funghi champignon freschi
 - 1/2 cipolla piccola (30g)
 - 400ml brodo vegetale caldo
 - 30ml vino bianco secco
-- 15g Parmigiano Reggiano grattugiato
-- 10g burro
-- 1 cucchiaio olio EVO
+- 10g Parmigiano Reggiano grattugiato
+- 1 cucchiaio olio EVO (10g)
 - Prezzemolo fresco
 - Sale, pepe
 
@@ -38,7 +58,7 @@
 7. Sfumare con vino: **2 min/100°C/vel 1**
 8. Aggiungere brodo caldo, sale, pepe
 9. Cuocere **13 min/100°C/vel 1 in senso antiorario**
-10. A fine cottura, aggiungere burro e Parmigiano
+10. A fine cottura, aggiungere il Parmigiano
 11. Mantecare **20 sec/vel 3**
 12. Servire con prezzemolo fresco e pepe
 
@@ -53,7 +73,7 @@
 6. Sfumare con vino bianco, far evaporare
 7. Aggiungere brodo un mestolo alla volta, mescolando spesso
 8. Continuare per 16-18 minuti fino a cottura desiderata
-9. Togliere dal fuoco, mantecare con burro e Parmigiano
+9. Togliere dal fuoco, mantecare con il Parmigiano
 10. Lasciar riposare 1 minuto coperto
 11. Servire con prezzemolo e pepe
 

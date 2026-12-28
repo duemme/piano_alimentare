@@ -6,16 +6,36 @@
 **Porzioni**: 1
 **Compatibilità**: 🤖 Bimby-ready (tutto in un colpo!)
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 850 kcal
-- Carboidrati: 130g
-- Proteine: 40g
-- Grassi: 25g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 736 | 101g | 47g | 15g | 6g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Pollo al Curry con Riso Basmati, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Petto di pollo | 140 | 144 | 0 | 32 | 1,7 |
+| Cipolle (bianche/dorate/rosse) | 40 | 15 | 3 | 0,4 | 0,0 |
+| Pomodori pelati | 100 | 23 | 3,5 | 1,2 | 0,2 |
+| Latte di cocco light | 100 | 78 | 3 | 0,8 | 7 |
+| Olio extravergine d'oliva | 5 | 45 | 0 | 0 | 5 |
+| Riso basmati | 115 | 405 | 90 | 9,2 | 0,7 |
+| Spinaci / cavolo riccio | 100 | 25 | 1,4 | 2,9 | 0,4 |
+| **Totale** | | **736** | **101** | **47** | **15** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Pollo al curry**:
-- 150g petto di pollo a cubetti
+- 140g petto di pollo a cubetti
 - 1/2 cipolla media (40g)
 - 1 spicchio aglio
 - 100g pomodori pelati
@@ -24,13 +44,13 @@
 - 1/2 cucchiaino curcuma
 - 1/2 cucchiaino paprika
 - 1/2 cucchiaino zenzero in polvere
-- 1 cucchiaio olio EVO
+- 1 cucchiaino abbondante olio EVO (5g)
 - Sale, peperoncino
 - Coriandolo fresco
 
 **Riso**:
-- 120g riso basmati
-- 250ml acqua
+- 115g riso basmati
+- 1 litro d'acqua per la cottura nel cestello Bimby (o 260ml se cotto in pentola per assorbimento)
 - Pizzico sale
 
 **Contorno**:
@@ -46,8 +66,8 @@
 5. Aggiungere pomodori pelati, latte cocco, sale: **8 min/100°C/vel 1 senso antiorario**
 6. **Trasferire curry in una ciotola**
 7. **Pulire velocemente boccale**
-8. Inserire riso, acqua, sale: **12 min/100°C/vel 1**
-9. Nel frattempo: **Verdure nel cestello vapore** sopra il riso (ultimi 5 minuti)
+8. Versare 1 litro d'acqua e un pizzico di sale nel boccale, riso nel cestello: **14 min/Varoma/vel 4**
+9. Negli ultimi 5 minuti: **verdure nel Varoma** posizionato sopra il boccale
 10. Servire riso con curry di pollo sopra e verdure a lato
 11. Guarnire con coriandolo fresco
 

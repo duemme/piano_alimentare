@@ -6,19 +6,39 @@
 **Porzioni**: 1
 **Compatibilità**: 🍳 Tradizionale (no cottura richiesta) | 🤖 Bimby per granola homemade
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 600 kcal
-- Carboidrati: 60g
-- Proteine: 35g
-- Grassi: 25g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 550 | 60g | 37g | 15g | 14g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Yogurt Greco Bowl Proteico, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Yogurt greco 0% grassi | 250 | 140 | 8,8 | 25 | 0,5 |
+| Fiocchi d'avena | 40 | 150 | 24 | 5,2 | 2,8 |
+| Miele | 5 | 16 | 4,1 | 0,0 | 0 |
+| Banane | 80 | 73 | 16 | 0,9 | 0,2 |
+| Frutti di bosco misti | 80 | 35 | 5,6 | 0,8 | 0,3 |
+| Mandorle | 15 | 91 | 0,8 | 3,3 | 7,9 |
+| Semi di chia | 10 | 45 | 0,8 | 1,7 | 3,1 |
+| **Totale** | | **550** | **60** | **37** | **15** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 - 250g yogurt greco 0% grassi
-- 50g fiocchi d'avena
-- 15g miele
-- 1 banana media (100g)
+- 40g fiocchi d'avena
+- 5g miele
+- 1 banana piccola (80g)
 - 80g frutti di bosco misti (freschi o surgelati)
-- 20g mandorle a scaglie
+- 15g mandorle a scaglie
 - 10g semi di chia
 - 1 cucchiaino cannella
 
@@ -57,6 +77,7 @@
 **Usare 40g granola homemade** al posto di fiocchi d'avena per bowl più croccante
 
 ## ⚠️ Sicurezza Alimentare
+- **Frutti di bosco surgelati**: Sbollentarli 2 minuti e farli raffreddare prima dell'uso (il Ministero della Salute lo raccomanda per i frutti di bosco surgelati consumati crudi, per il rischio di epatite A); oppure usare frutti di bosco freschi ben lavati
 - **Conservazione yogurt**: Mantenere in frigo a 4°C, rispettare data scadenza
 - **Frutti di bosco**: Lavare accuratamente se freschi
 - **Frutta secca**: Controllare che non sia rancida (odore/sapore amaro)

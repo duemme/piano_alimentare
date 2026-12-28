@@ -6,11 +6,27 @@
 **Porzioni**: 1
 **Compatibilità**: 🍳 Tradizionale | 🤖 Bimby per burro arachidi homemade
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 350 kcal
-- Carboidrati: 50g
-- Proteine: 15g
-- Grassi: 10g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Porzione | 350 | 46g | 11g | 12g | 7g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Pane con Burro di Arachidi e Banana, Porzione</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Pane integrale | 60 | 154 | 27 | 5,4 | 1,8 |
+| Burro di arachidi 100% | 20 | 123 | 2,6 | 5 | 10 |
+| Banane | 80 | 73 | 16 | 0,9 | 0,2 |
+| **Totale** | | **350** | **46** | **11** | **12** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
@@ -19,7 +35,7 @@
 - 20g burro di arachidi naturale (solo arachidi, no zuccheri aggiunti)
 
 **Topping**:
-- 1/2 banana media (50g) a rondelle
+- 1 banana piccola (80g) a rondelle
 - Cannella in polvere
 - Opzionali: Gocce cioccolato fondente (5g), miele (5g), semi di chia
 

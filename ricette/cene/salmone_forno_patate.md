@@ -6,17 +6,33 @@
 **Porzioni**: 1
 **Compatibilità**: 🔄 Adattabile (Forno tradizionale o Bimby vapore)
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 600 kcal
-- Carboidrati: 50g
-- Proteine: 28g
-- Grassi: 20g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 598 | 48g | 38g | 25g | 11g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Salmone al Forno con Patate Dolci, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Filetto di salmone | 150 | 296 | 0 | 30 | 20 |
+| Patate dolci | 250 | 208 | 44 | 4 | 0,2 |
+| Olio extravergine d'oliva | 5 | 45 | 0 | 0 | 5 |
+| Broccoli | 150 | 49 | 4,5 | 4,5 | 0,6 |
+| **Totale** | | **598** | **48** | **38** | **25** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Salmone**:
-- 120g filetto di salmone fresco
-- 1 cucchiaio olio EVO
+- 150g filetto di salmone fresco
 - 1 cucchiaino paprika affumicata
 - 1/2 cucchiaino cumino
 - Succo di 1/2 limone
@@ -24,8 +40,8 @@
 - Aneto fresco o prezzemolo
 
 **Patate dolci**:
-- 150g patate dolci
-- 1/2 cucchiaio olio EVO
+- 250g patate dolci
+- 1/2 cucchiaio olio EVO (5g)
 - 1/2 cucchiaino cannella
 - Sale
 
@@ -43,7 +59,7 @@
    - Disporre su teglia con carta forno
 3. **Infornare patate per 10 minuti** (hanno bisogno più tempo)
 4. **Nel frattempo - Marinare salmone**:
-   - Mescolare olio, paprika, cumino, succo limone, sale, pepe
+   - Mescolare paprika, cumino, succo limone, sale, pepe (il salmone è già grasso, non serve olio)
    - Spennellare salmone su entrambi i lati
 5. **Dopo 10 min**: Aggiungere salmone e broccoli sulla teglia
 6. **Infornare tutto 12-15 minuti**

@@ -6,21 +6,41 @@
 **Porzioni**: 1
 **Compatibilità**: 🍳 Tradizionale
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 850 kcal
-- Carboidrati: 130g
-- Proteine: 40g
-- Grassi: 25g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 790 | 87g | 50g | 24g | 14g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Pasta Integrale Pollo e Pomodoro, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Pasta integrale | 120 | 416 | 77 | 16 | 3 |
+| Petto di pollo | 110 | 113 | 0 | 25 | 1,3 |
+| Olio extravergine d'oliva | 5 | 45 | 0 | 0 | 5 |
+| Passata di pomodoro | 200 | 52 | 8 | 2,6 | 0,4 |
+| Olio extravergine d'oliva | 10 | 90 | 0 | 0 | 10 |
+| Parmigiano Reggiano | 15 | 58 | 0 | 5,0 | 4,2 |
+| Zucchine | 100 | 16 | 2 | 1,3 | 0,1 |
+| **Totale** | | **790** | **87** | **50** | **24** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Pasta**:
-- 110g pasta integrale (penne, fusilli, rigatoni)
+- 120g pasta integrale (penne, fusilli, rigatoni)
 - Sale per cottura
 
 **Pollo speziato**:
-- 130g petto di pollo a strisce
-- 1 cucchiaio olio EVO
+- 110g petto di pollo a strisce
+- 1/2 cucchiaio olio EVO (5g) per il pollo
 - 1 cucchiaino paprika affumicata
 - 1/2 cucchiaino aglio in polvere
 - Sale, pepe nero
@@ -28,7 +48,7 @@
 **Sugo al pomodoro**:
 - 200g passata di pomodoro o pelati
 - 1 spicchio aglio
-- 1 cucchiaio olio EVO
+- 1 cucchiaio olio EVO (10g) per il sugo
 - Basilico fresco
 - Origano secco
 - Sale, pepe

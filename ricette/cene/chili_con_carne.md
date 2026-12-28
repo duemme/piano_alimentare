@@ -6,16 +6,39 @@
 **Porzioni**: 1 (ricetta scalabile x4 per meal prep)
 **Compatibilità**: 🤖 Bimby-ready (PERFETTO per cottura automatica!)
 
-## Macro per porzione (Giorno Allenamento)
-- Calorie: 550 kcal
-- Carboidrati: 72g
-- Proteine: 20g
-- Grassi: 17g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Allenamento | 654 | 85g | 41g | 14g | 14g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Chili con Carne e Fagioli, Giorno Allenamento</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Carne macinata di manzo (90% magra) | 110 | 187 | 0 | 22 | 11 |
+| Fagioli rossi/neri in scatola (peso scolato) | 120 | 132 | 18 | 9,6 | 0,7 |
+| Pomodori pelati | 150 | 34 | 5,2 | 1,8 | 0,3 |
+| Mais dolce in scatola (scolato) | 50 | 43 | 7,5 | 1,2 | 0,6 |
+| Cipolle (bianche/dorate/rosse) | 40 | 15 | 3 | 0,4 | 0,0 |
+| Peperoni | 60 | 17 | 2,7 | 0,6 | 0,2 |
+| Cacao amaro in polvere | 1 | 4 | 0,1 | 0,2 | 0,2 |
+| Brodo vegetale | 100 | 5 | 0,7 | 0,3 | 0,1 |
+| Concentrato di pomodoro | 5 | 4 | 0,8 | 0,2 | 0,0 |
+| Riso basmati | 60 | 211 | 47 | 4,8 | 0,4 |
+| **Totale** | | **654** | **85** | **41** | **14** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti (Porzione Singola)
 
 **Base**:
-- 80g carne macinata di manzo (90% magra)
+- 110g carne macinata di manzo (90% magra)
 - 120g fagioli rossi in scatola (scolati)
 - 150g pomodori pelati
 - 50g mais dolce
@@ -30,16 +53,15 @@
 - 1 cucchiaino paprika affumicata
 - 1/2 cucchiaino peperoncino in polvere (chipotle se disponibile)
 - 1/2 cucchiaino origano secco
-- 1/2 cucchiaino cacao amaro in polvere (segreto per profondità!)
+- 1/2 cucchiaino (1g) cacao amaro in polvere (segreto per profondità!)
 - Sale, pepe nero
 
 **Altri**:
-- 1 cucchiaio olio EVO
 - 100ml brodo di carne o vegetale
-- 1 cucchiaino concentrato di pomodoro
+- 1 cucchiaino (5g) concentrato di pomodoro
 
 **Servire con**:
-- 60g riso basmati cotto (20g crudo)
+- 60g riso basmati crudo (circa 150g da cotto)
 - Yogurt greco, coriandolo fresco, lime
 
 ## Preparazione
@@ -48,7 +70,7 @@
 
 **Batch singola porzione**:
 1. Inserire cipolla, aglio, peperone: **3 sec/vel 5**
-2. Aggiungere olio: **3 min/100°C/vel 1**
+2. Aggiungere 2 cucchiai di brodo: **3 min/100°C/vel 1** (soffritto senza olio, la carne rilascia i suoi grassi)
 3. Aggiungere carne macinata: **5 min/100°C/vel 1 senso antiorario** con misurino aperto (sbriciolare con spatola)
 4. Aggiungere tutte le spezie: **10 sec/vel 3**
 5. Aggiungere pomodori, brodo, concentrato, fagioli, mais
@@ -66,7 +88,7 @@
 **Vantaggi Bimby**: Cottura lunga automatica perfetta, zero supervisione, ideale per meal prep!
 
 ### 🍳 Metodo Tradizionale
-1. In pentola capiente, scaldare olio e soffriggere cipolla, aglio, peperone 5 minuti
+1. In pentola antiaderente capiente, appassire cipolla, aglio e peperone 5 minuti con 2 cucchiai di brodo
 2. Aggiungere carne macinata, rosolare 5 minuti rompendo con cucchiaio
 3. Aggiungere tutte le spezie, tostare 1 minuto
 4. Aggiungere pomodori, brodo, concentrato, fagioli, mais

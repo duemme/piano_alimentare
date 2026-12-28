@@ -6,17 +6,40 @@
 **Porzioni**: 1
 **Compatibilità**: 🍳 Tradizionale (padella o forno)
 
-## Macro per porzione (Giorno Riposo)
-- Calorie: 600 kcal
-- Carboidrati: 50g
-- Proteine: 28g
-- Grassi: 20g
+<!-- GENERATO:macro:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+## Valori nutrizionali per porzione
+
+| Versione | kcal | Carboidrati | Proteine | Grassi | Fibra |
+|---|---:|---:|---:|---:|---:|
+| Giorno Riposo | 595 | 48g | 40g | 25g | 9g |
+
+Le kcal sono calcolate come 4×carboidrati + 4×proteine + 9×grassi + 2×fibra. Spezie, erbe, aglio, sale e succo di limone/lime sono trascurabili e non contati.
+
+<details><summary>Dettaglio per ingrediente: Frittata di Verdure con Patate, Giorno Riposo</summary>
+
+| Ingrediente | Grammi | kcal | Carb. | Prot. | Grassi |
+|---|---:|---:|---:|---:|---:|
+| Uova medie | 100 | 138 | 0,7 | 12 | 9,5 |
+| Albume d'uovo | 132 | 64 | 0,9 | 15 | 0,3 |
+| Parmigiano Reggiano | 10 | 38 | 0 | 3,3 | 2,8 |
+| Patate | 100 | 77 | 16 | 2 | 0,1 |
+| Zucchine | 80 | 13 | 1,6 | 1,0 | 0,1 |
+| Peperoni | 60 | 17 | 2,7 | 0,6 | 0,2 |
+| Cipolle (bianche/dorate/rosse) | 40 | 15 | 3 | 0,4 | 0,0 |
+| Spinaci / cavolo riccio | 50 | 13 | 0,7 | 1,4 | 0,2 |
+| Olio extravergine d'oliva | 10 | 90 | 0 | 0 | 10 |
+| Pane integrale | 50 | 128 | 22 | 4,5 | 1,5 |
+| **Totale** | | **595** | **48** | **40** | **25** |
+
+</details>
+<!-- GENERATO:macro:fine -->
 
 ## Ingredienti
 
 **Base frittata**:
-- 2 uova intere + 2 albumi
-- 20g Parmigiano Reggiano grattugiato
+- 2 uova intere + 4 albumi
+- 10g Parmigiano Reggiano grattugiato
 - Sale, pepe, noce moscata
 - Erbe aromatiche (basilico, prezzemolo)
 
@@ -28,10 +51,10 @@
 - 50g spinaci freschi (o 30g surgelati)
 
 **Cottura**:
-- 1 cucchiaio olio EVO
+- 1 cucchiaio olio EVO (10g)
 
 **Contorno**:
-- 80g pane integrale (2 fette)
+- 50g pane integrale (1 fetta grande)
 - Insalata mista fresca
 
 ## Preparazione

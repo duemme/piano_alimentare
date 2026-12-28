@@ -1,348 +1,394 @@
 # Lista della Spesa Settimanale 🛒
 
-> **Nota**: Questa lista copre TUTTA la settimana (Lunedì-Sabato) secondo il [piano settimanale](piano_settimanale.md).
-> Domenica = giornata libera (spesa secondo preferenze personali)
+> **Nota**: Ci sono due liste, una per la Settimana A e una per la Settimana B del [piano settimanale](piano_settimanale.md). Coprono tutta la settimana, domenica compresa (escluso il pasto libero).
 
 ---
 
-## 🍖 PROTEINE ANIMALI
+## 🧮 Quantità della Settimana
 
-### Carni Bianche
-- [ ] **Petto di pollo**: 1kg circa
-  - Risotto funghi: 120g
-  - Curry: 150g
-  - Burrito bowl: 120g
-  - Pasta pomodoro: 130g
-  - Teriyaki: 100g
-  - Tacos: 110g
+Quantità **nette** (peso edibile, legumi e tonno sgocciolati) calcolate sommando le ricette del piano, da lunedì a domenica (il pasto libero della domenica escluso). Il piano alterna due settimane tipo, A e B: usa la lista della settimana che stai per iniziare. Hummus ed energy balls si preparano a batch interi: in lista c'è il batch completo, anche se il piano ne usa solo una parte (il resto è scorta per spuntini extra o per la settimana dopo, vedi le ricette per la conservazione).
 
-- [ ] **Carne macinata tacchino**: 120g
-  - Polpette: 120g
+Arrotonda per eccesso alla confezione più vicina e aggiungi un 10% per gli scarti (bucce, gambi, lische).
 
-### Carni Rosse
-- [ ] **Carne macinata manzo** (90% magra): 200g
-  - Chili con carne: 80g
-  - Polpette (se usi manzo): opzionale
+## 📗 Settimana A
 
-### Pesce
-- [ ] **Filetto di salmone fresco**: 250-300g
-  - Salmone forno patate: 120g
-  - Poké bowl: 150g
+<!-- GENERATO:spesa_A:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+### 🍗 Carne e salumi
 
-- [ ] **Filetto di merluzzo fresco**: 140g
-  - Merluzzo forno verdure: 140g
+- [ ] **Bresaola**: 50 g
+  - Frutta e frutta secca 50 g
+- [ ] **Carne macinata di manzo (90% magra)**: 110 g
+  - Chili 110 g
+- [ ] **Carne macinata di tacchino**: 140 g
+  - Polpette 140 g
+- [ ] **Petto di pollo**: 630 g
+  - Risotto funghi 140 g · Curry pollo 140 g · Burrito bowl 130 g · Pasta pollo 110 g · Teriyaki 110 g
 
-- [ ] **Tonno in scatola al naturale**: 4 scatolette (da 80g sgocc.)
-  - Insalata farro: 160g
+### 🐟 Pesce
 
-### Salumi
-- [ ] **Bresaola**: 100g (spuntini)
+- [ ] **Filetto di merluzzo**: 200 g
+  - Merluzzo 200 g
+- [ ] **Filetto di salmone**: 270 g
+  - Salmone forno 150 g · Poké bowl 120 g
+- [ ] **Tonno al naturale (sgocciolato)**: 240 g
+  - Insalata farro 140 g · Fagioli e tonno 100 g
 
-### Uova
-- [ ] **Uova medie**: 15-18 uova
-  - Shakshuka: 3
-  - Toast uova avocado: 3 (2 intere + 1 albume)
-  - Frittata: 4 (2 intere + 2 albumi)
-  - Pancakes: 2
-  - Polpette: 1
-  - Uso generale/spuntini
+### 🥚 Uova
 
----
+- [ ] **Albumi**: 8 (da 8 uova in più, oppure albume in brick)
+  - Frittata 132 g · Toast uova avocado 66 g · Shakshuka 66 g
+- [ ] **Uova medie**: 11 uova
+  - Hummus 100 g · Frittata 100 g · Pancakes 100 g · Polpette 45 g · Toast uova avocado 100 g · Shakshuka 100 g
 
-## 🥛 LATTICINI E DERIVATI
+### 🥛 Latticini
 
-### Latte e Yogurt
-- [ ] **Latte parzialmente scremato**: 2 litri
-  - Porridge: 500ml
-  - Pancakes: 120ml
-  - Smoothie: 700ml
-  - Polpette: 30ml
-  - Uso generale
+- [ ] **Latte parzialmente scremato**: 1,11 kg
+  - Porridge 450 g · Pancakes 100 g · Smoothie 500 g · Polpette 30 g · Energy balls batch (1 batch) 30 g
+- [ ] **Parmigiano Reggiano**: 40 g
+  - Risotto funghi 10 g · Frittata 10 g · Polpette 5 g · Pasta pollo 15 g
+- [ ] **Ricotta vaccina**: 50 g
+  - Ricotta e frutti 50 g
+- [ ] **Yogurt greco 0% grassi**: 1,57 kg
+  - Porridge 350 g · Frutta e frutta secca 600 g · Yogurt bowl 500 g · Burrito bowl 20 g · Ricotta e frutti 100 g
 
-- [ ] **Yogurt greco 0% grassi**: 1.5kg
-  - Bowl colazioni: 250g
-  - Spuntini frutta: 300g
-  - Condimenti tacos/burrito: 100g
-  - Smoothie: 100g
-  - Uso generale
+### 🌾 Cereali, pane e pasta
 
-### Formaggi
-- [ ] **Parmigiano Reggiano**: 150g grattugiato
-  - Risotto: 15g
-  - Polpette: 15g
-  - Frittata: 20g
-  - Pasta: 15g
-  - Uso generale
+- [ ] **Crackers integrali**: 40 g
+  - Hummus 40 g
+- [ ] **Farina 00**: 30 g
+  - Pancakes 30 g
+- [ ] **Farina d'avena**: 50 g
+  - Pancakes 50 g
+- [ ] **Farro perlato**: 100 g
+  - Insalata farro 100 g
+- [ ] **Fiocchi d'avena**: 290 g
+  - Porridge 110 g · Yogurt bowl 80 g · Energy balls batch (1 batch) 100 g
+- [ ] **Pane integrale**: 490 g
+  - Frittata 50 g · Pane e burro arachidi 60 g · Polpette 60 g · Toast uova avocado 110 g · Shakshuka 100 g · Merluzzo 80 g · Fagioli e tonno 30 g
+- [ ] **Pasta integrale**: 120 g
+  - Pasta pollo 120 g
+- [ ] **Riso Carnaroli/Arborio**: 80 g
+  - Risotto funghi 80 g
+- [ ] **Riso basmati**: 435 g
+  - Curry pollo 115 g · Burrito bowl 70 g · Poké bowl 120 g · Chili 60 g · Teriyaki 70 g
 
-- [ ] **Burro**: 30g
-  - Risotto: 10g
-  - Uso generale
+### 🫘 Legumi e mais
 
-- [ ] **Feta** (opzionale): 80g
-  - Shakshuka: 20g
-  - Buddha bowl: 30g
-  - Insalata farro: 30g
+- [ ] **Ceci in scatola (peso scolato)**: 400 g
+  - Hummus batch (1 batch) 400 g
+- [ ] **Edamame sgusciati (surgelati)**: 50 g
+  - Poké bowl 50 g
+- [ ] **Fagioli rossi/neri in scatola (peso scolato)**: 400 g
+  - Burrito bowl 80 g · Chili 120 g · Fagioli e tonno 200 g
+- [ ] **Mais dolce in scatola (scolato)**: 150 g
+  - Burrito bowl 50 g · Chili 50 g · Insalata farro 50 g
 
----
+### 🥗 Verdura
 
-## 🌾 CARBOIDRATI
+- [ ] **Broccoli**: 230 g
+  - Salmone forno 150 g · Teriyaki 80 g
+- [ ] **Carote**: 100 g
+  - Poké bowl 50 g · Teriyaki 50 g
+- [ ] **Cavolo rosso**: 20 g
+  - Poké bowl 20 g
+- [ ] **Cetrioli**: 130 g
+  - Poké bowl 50 g · Insalata farro 80 g
+- [ ] **Cipolle (bianche/dorate/rosse)**: 370 g
+  - Risotto funghi 30 g · Frittata 40 g · Curry pollo 40 g · Burrito bowl 20 g · Polpette 30 g · Chili 40 g · Insalata farro 30 g · Merluzzo 50 g · Teriyaki 40 g · Fagioli e tonno 50 g
+- [ ] **Cipollotti**: 15 g
+  - Poké bowl 15 g
+- [ ] **Funghi champignon freschi**: 50 g
+  - Risotto funghi 50 g
+- [ ] **Patate**: 100 g
+  - Frittata 100 g
+- [ ] **Patate dolci**: 250 g
+  - Salmone forno 250 g
+- [ ] **Peperoni**: 390 g
+  - Frittata 60 g · Burrito bowl 50 g · Chili 60 g · Shakshuka 80 g · Merluzzo 80 g · Teriyaki 60 g
+- [ ] **Pomodorini / pomodori freschi**: 480 g
+  - Burrito bowl 30 g · Toast uova avocado 50 g · Insalata farro 100 g · Merluzzo 150 g · Fagioli e tonno 150 g
+- [ ] **Rucola**: 80 g
+  - Insalata farro 50 g · Fagioli e tonno 30 g
+- [ ] **Spinaci / cavolo riccio**: 200 g
+  - Frittata 50 g · Curry pollo 100 g · Smoothie 50 g
+- [ ] **Verdure crude per bastoncini (carote, sedano, finocchio, cetrioli)**: 200 g
+  - Hummus 200 g
+- [ ] **Zucchine**: 430 g
+  - Frittata 80 g · Polpette 150 g · Merluzzo 100 g · Pasta pollo 100 g
 
-### Cereali e Derivati
-- [ ] **Fiocchi d'avena**: 290g (o 590g se fai granola homemade)
-  - Porridge (2x): 140g (60g + 80g)
-  - Yogurt bowl: 50g (se usi fiocchi diretti)
-  - Energy balls batch: 100g
-  - **Opzionale - Granola homemade batch**: 350g (sostituisce i 50g sopra)
+### 🍎 Frutta
 
-- [ ] **Riso basmati**: 500g
-  - Curry (1x): 120g crudo
-  - Poké bowl (1x): 120g crudo
-  - Burrito bowl (1x): 90g crudo
-  - Chili (1x): 20g crudo (60g cotto)
-  - Teriyaki (1x): 80g crudo (240g cotto)
-  - Buffer meal prep/extra: 70g
+- [ ] **Avocado**: 60 g
+  - Burrito bowl 30 g · Toast uova avocado 30 g
+- [ ] **Banane**: 900 g
+  - Porridge 180 g · Pancakes 100 g · Pane e burro arachidi 80 g · Smoothie 280 g · Yogurt bowl 160 g · Frutta e frutta secca 100 g
+- [ ] **Frutti di bosco misti**: 710 g
+  - Smoothie 150 g · Yogurt bowl 160 g · Ricotta e frutti 100 g · Frutta e frutta secca 300 g
+- [ ] **Mele**: 360 g
+  - Frutta e frutta secca 300 g · Smoothie 60 g
 
-- [ ] **Riso Carnaroli/Arborio**: 100g
-  - Risotto funghi (1x): 100g
+### 🥜 Frutta secca, semi e creme
 
-- [ ] **Farro perlato**: 100g
-  - Insalata farro (1x): 100g
+- [ ] **Burro di arachidi 100%**: 90 g
+  - Pane e burro arachidi 20 g · Smoothie 10 g · Energy balls batch (1 batch) 60 g
+- [ ] **Mandorle**: 65 g
+  - Porridge 20 g · Frutta e frutta secca 15 g · Yogurt bowl 30 g
+- [ ] **Nocciole**: 20 g
+  - Frutta e frutta secca 20 g
+- [ ] **Noci**: 15 g
+  - Frutta e frutta secca 10 g · Ricotta e frutti 5 g
+- [ ] **Semi di chia**: 45 g
+  - Smoothie 5 g · Yogurt bowl 20 g · Energy balls batch (1 batch) 20 g
+- [ ] **Semi di lino**: 5 g
+  - Smoothie 5 g
+- [ ] **Semi di sesamo**: 3 g
+  - Poké bowl 3 g
 
-- [ ] **Pasta integrale**: 110g
-  - Pasta pomodoro (1x): 110g
+### 🫙 Dispensa (oli, salse, conserve)
 
-### Pane e Prodotti da Forno
-- [ ] **Pane integrale a fette**: 1 pacco (500g circa)
-  - Colazioni toast: 200g
-  - Cene con pane: 200g
-  - Spuntini: 180g
-  - Polpette (pangrattato): 30g
+- [ ] **Alghe wakame reidratate**: 10 g
+  - Poké bowl 10 g
+- [ ] **Amido di mais (maizena)**: 3 g
+  - Teriyaki 3 g
+- [ ] **Brodo vegetale**: 500 g
+  - Risotto funghi 400 g · Chili 100 g
+- [ ] **Cacao amaro in polvere**: 11 g
+  - Chili 1 g · Smoothie 10 g
+- [ ] **Concentrato di pomodoro**: 5 g
+  - Chili 5 g
+- [ ] **Funghi porcini secchi**: 20 g
+  - Risotto funghi 20 g
+- [ ] **Gocce di cioccolato fondente**: 30 g
+  - Energy balls batch (1 batch) 30 g
+- [ ] **Latte di cocco light**: 100 g
+  - Curry pollo 100 g
+- [ ] **Miele**: 103 g
+  - Porridge 10 g · Yogurt bowl 10 g · Ricotta e frutti 10 g · Smoothie 7 g · Teriyaki 10 g · Energy balls batch (1 batch) 56 g
+- [ ] **Mirin**: 17 g
+  - Teriyaki 17 g
+- [ ] **Olio di sesamo**: 15 g
+  - Teriyaki 15 g
+- [ ] **Olio extravergine d'oliva**: 130 g
+  - Risotto funghi 10 g · Frittata 10 g · Curry pollo 5 g · Salmone forno 5 g · Burrito bowl 5 g · Polpette 5 g · Shakshuka 8 g · Insalata farro 5 g · Merluzzo 10 g · Pasta pollo 15 g · Fagioli e tonno 15 g · Hummus batch (1 batch) 37 g
+- [ ] **Olive nere denocciolate**: 40 g
+  - Insalata farro 20 g · Merluzzo 20 g
+- [ ] **Passata di pomodoro**: 650 g
+  - Polpette 250 g · Shakshuka 200 g · Pasta pollo 200 g
+- [ ] **Pomodori pelati**: 250 g
+  - Curry pollo 100 g · Chili 150 g
+- [ ] **Salsa di soia**: 51 g
+  - Poké bowl 17 g · Teriyaki 34 g
+- [ ] **Salsa messicana / pico de gallo**: 30 g
+  - Burrito bowl 30 g
+- [ ] **Sciroppo d'acero**: 15 g
+  - Pancakes 15 g
+- [ ] **Senape di Digione**: 5 g
+  - Insalata farro 5 g
+- [ ] **Tahini (pasta di sesamo)**: 50 g
+  - Hummus batch (1 batch) 50 g
 
-- [ ] **Tortillas integrali di grano**: 1 pacco (8-10 tortillas)
-  - Tacos: 3 tortillas (70g)
+### 💊 Integratori
 
-- [ ] **Crackers integrali**: 1 pacco
-  - Spuntini hummus: 60-90g
-
-### Patate
-- [ ] **Patate**: 250g
-  - Frittata: 100g
-  - Altre preparazioni: 150g
-
-- [ ] **Patate dolci**: 200g
-  - Salmone forno (1x): 150g
-  - Buffer: 50g
-
----
-
-## 🥗 VERDURE FRESCHE
-
-### Verdure a Foglia
-- [ ] **Spinaci freschi**: 200g
-  - Frittata (1x): 50g
-  - Green smoothie (1x): 50g
-  - Uso generale insalate: 100g
-
-- [ ] **Lattuga iceberg/romana**: 2 teste
-  - Tacos: 50g
-  - Insalate varie: resto
-
-- [ ] **Rucola**: 1 busta (100g)
-  - Insalata farro: 50g
-  - Piadine varie
-
-
-### Pomodori
-- [ ] **Pomodorini ciliegino**: 1kg
-  - Merluzzo forno: 150g
-  - Tacos: 50g
-  - Insalata farro: 100g
-  - Toast: 50g
-  - Frittata: 60g (opz)
-  - Uso generale
-
-- [ ] **Pomodori pelati**: 3 scatole (400g)
-  - Pasta pomodoro: 200g
-  - Curry: 100g
-  - Polpette: 250g
-  - Shakshuka: 200g
-  - Chili: 150g
-
-- [ ] **Passata di pomodoro**: 1 bottiglia (700g)
-  - Risotto: uso minimo
-  - Altre preparazioni
-
-- [ ] **Concentrato di pomodoro**: 1 tubetto
-  - Chili: 1 cucchiaino
-
-### Verdure Miste
-- [ ] **Zucchine**: 800g
-  - Pasta pomodoro (1x): 100g
-  - Frittata (1x): 80g
-  - Merluzzo forno (1x): 100g
-  - Uso generale contorni: 520g
-
-- [ ] **Peperoni misti** (rossi, gialli): 800g
-  - Shakshuka: 80g
-  - Frittata: 60g
-  - Merluzzo: 80g
-  - Burrito bowl: 50g
-  - Tacos: prep
-  - Uso generale
-
-- [ ] **Broccoli**: 400g
-  - Salmone forno (1x): 150g
-  - Poké bowl (1x): 50g
-  - Teriyaki (1x): 80g
-  - Buffer: 120g
-
-- [ ] **Carote**: 800g
-  - Poké bowl (1x): 50g
-  - Hummus bastoncini snack: 300g
-  - Teriyaki (1x): 50g
-  - Uso generale contorni: 400g
-
-- [ ] **Cetrioli**: 500g
-  - Poké bowl: 50g
-  - Insalata farro: 80g
-  - Hummus bastoncini: 200g
-
-- [ ] **Cipolla bianca/gialla**: 600g (5-6 cipolle medie)
-  - Quasi tutte le ricette
-
-- [ ] **Cipolla rossa**: 200g (2 cipolle)
-  - Merluzzo: 50g
-  - Tacos: 30g
-  - Insalata farro: 30g
-  - Burrito bowl: 20g
-
-- [ ] **Aglio**: 2 teste
-  - Tutte le ricette
-
-- [ ] **Funghi champignon freschi**: 150g
-  - Risotto: 50g
-  - Altre prep
-
-### Verdure per Bastoncini (Snack)
-- [ ] **Sedano**: 1 cespo
-- [ ] **Finocchio**: 1 bulbo
+- [ ] **Proteine in polvere (whey)**: 120 g
+  - Pancakes 15 g · Smoothie 55 g · Energy balls batch (1 batch) 50 g
+<!-- GENERATO:spesa_A:fine -->
 
 ---
 
-## 🥑 FRUTTA FRESCA
+## 📘 Settimana B
 
-- [ ] **Banane**: 2kg (12-15 banane)
-  - Colazioni: 5
-  - Spuntini: 5
-  - Smoothie: 4
+<!-- GENERATO:spesa_B:inizio -->
+<!-- Sezione generata da strumenti/genera.py a partire da dati/: non modificarla a mano, cambia i dati e rilancia lo script. -->
+### 🍗 Carne e salumi
 
-- [ ] **Mele**: 1kg (4-5 mele)
-  - Spuntini
+- [ ] **Bresaola**: 50 g
+  - Frutta e frutta secca 50 g
+- [ ] **Carne macinata di manzo (90% magra)**: 110 g
+  - Chili 110 g
+- [ ] **Carne macinata di tacchino**: 140 g
+  - Polpette 140 g
+- [ ] **Petto di pollo**: 590 g
+  - Cous cous pollo 120 g · Pasta pollo 110 g · Tacos 110 g · Risotto funghi 140 g · Teriyaki 110 g
 
-- [ ] **Frutti di bosco misti**: 800g (freschi o surgelati)
-  - Yogurt bowl: 80g
-  - Smoothie: 150g x 2
-  - Spuntini: 300g
+### 🐟 Pesce
 
-- [ ] **Limoni**: 6-8 pezzi
-  - Condimenti varie ricette
+- [ ] **Filetto di merluzzo**: 200 g
+  - Merluzzo 200 g
+- [ ] **Filetto di salmone**: 120 g
+  - Poké bowl 120 g
+- [ ] **Tonno al naturale (sgocciolato)**: 240 g
+  - Insalata farro 140 g · Fagioli e tonno 100 g
 
-- [ ] **Lime**: 3-4 pezzi
-  - Burrito, tacos, poké
+### 🥚 Uova
 
-- [ ] **Arance**: 2-3 (opzionale spuntini)
+- [ ] **Albumi**: 8 (da 8 uova in più, oppure albume in brick)
+  - Toast uova avocado 66 g · Shakshuka 66 g · Frittata 132 g
+- [ ] **Uova medie**: 11 uova
+  - Buddha bowl 50 g · Hummus 50 g · Toast uova avocado 100 g · Shakshuka 100 g · Polpette 45 g · Pancakes 100 g · Frittata 100 g
 
-- [ ] **Avocado**: 4 pezzi (circa 150g l'uno)
-  - Toast uova (1x): 60g (1/2 avocado)
-  - Poké bowl (1x): 30g
-  - Burrito bowl (1x): 30g
-  - Tacos (1x): 30g
-  - Totale: 150g (1 avocado pieno)
+### 🥛 Latticini
+
+- [ ] **Latte parzialmente scremato**: 1,21 kg
+  - Porridge 450 g · Smoothie 500 g · Polpette 30 g · Pancakes 100 g · Overnight oats 100 g · Energy balls batch (1 batch) 30 g
+- [ ] **Parmigiano Reggiano**: 40 g
+  - Polpette 5 g · Pasta pollo 15 g · Risotto funghi 10 g · Frittata 10 g
+- [ ] **Ricotta vaccina**: 50 g
+  - Ricotta e frutti 50 g
+- [ ] **Yogurt greco 0% grassi**: 1,93 kg
+  - Porridge 350 g · Buddha bowl 100 g · Frutta e frutta secca 900 g · Ricotta e frutti 100 g · Tacos 30 g · Overnight oats 200 g · Yogurt bowl 250 g
+
+### 🌾 Cereali, pane e pasta
+
+- [ ] **Cous cous (secco)**: 150 g
+  - Cous cous pollo 150 g
+- [ ] **Crackers integrali**: 20 g
+  - Hummus 20 g
+- [ ] **Farina 00**: 30 g
+  - Pancakes 30 g
+- [ ] **Farina d'avena**: 50 g
+  - Pancakes 50 g
+- [ ] **Farro perlato**: 100 g
+  - Insalata farro 100 g
+- [ ] **Fiocchi d'avena**: 300 g
+  - Porridge 110 g · Overnight oats 50 g · Yogurt bowl 40 g · Energy balls batch (1 batch) 100 g
+- [ ] **Pane integrale**: 490 g
+  - Merluzzo 80 g · Toast uova avocado 110 g · Shakshuka 100 g · Polpette 60 g · Pane e burro arachidi 60 g · Fagioli e tonno 30 g · Frittata 50 g
+- [ ] **Pasta integrale**: 120 g
+  - Pasta pollo 120 g
+- [ ] **Quinoa**: 40 g
+  - Buddha bowl 40 g
+- [ ] **Riso Carnaroli/Arborio**: 80 g
+  - Risotto funghi 80 g
+- [ ] **Riso basmati**: 250 g
+  - Chili 60 g · Poké bowl 120 g · Teriyaki 70 g
+- [ ] **Tortillas integrali**: 95 g
+  - Tacos 95 g
+
+### 🫘 Legumi e mais
+
+- [ ] **Ceci in scatola (peso scolato)**: 550 g
+  - Buddha bowl 150 g · Hummus batch (1 batch) 400 g
+- [ ] **Edamame sgusciati (surgelati)**: 50 g
+  - Poké bowl 50 g
+- [ ] **Fagioli rossi/neri in scatola (peso scolato)**: 320 g
+  - Chili 120 g · Fagioli e tonno 200 g
+- [ ] **Mais dolce in scatola (scolato)**: 120 g
+  - Chili 50 g · Insalata farro 50 g · Tacos 20 g
+
+### 🥗 Verdura
+
+- [ ] **Broccoli**: 160 g
+  - Buddha bowl 80 g · Teriyaki 80 g
+- [ ] **Carote**: 150 g
+  - Buddha bowl 50 g · Poké bowl 50 g · Teriyaki 50 g
+- [ ] **Cavolo rosso**: 20 g
+  - Poké bowl 20 g
+- [ ] **Cetrioli**: 130 g
+  - Insalata farro 80 g · Poké bowl 50 g
+- [ ] **Cipolle (bianche/dorate/rosse)**: 340 g
+  - Merluzzo 50 g · Chili 40 g · Insalata farro 30 g · Polpette 30 g · Tacos 30 g · Risotto funghi 30 g · Fagioli e tonno 50 g · Teriyaki 40 g · Frittata 40 g
+- [ ] **Cipollotti**: 15 g
+  - Poké bowl 15 g
+- [ ] **Funghi champignon freschi**: 50 g
+  - Risotto funghi 50 g
+- [ ] **Lattuga iceberg/romana**: 50 g
+  - Tacos 50 g
+- [ ] **Patate**: 100 g
+  - Frittata 100 g
+- [ ] **Patate dolci**: 100 g
+  - Buddha bowl 100 g
+- [ ] **Peperoni**: 440 g
+  - Merluzzo 80 g · Cous cous pollo 100 g · Chili 60 g · Shakshuka 80 g · Teriyaki 60 g · Frittata 60 g
+- [ ] **Pomodorini / pomodori freschi**: 600 g
+  - Merluzzo 150 g · Toast uova avocado 50 g · Cous cous pollo 100 g · Insalata farro 100 g · Tacos 50 g · Fagioli e tonno 150 g
+- [ ] **Rucola**: 80 g
+  - Insalata farro 50 g · Fagioli e tonno 30 g
+- [ ] **Spinaci / cavolo riccio**: 150 g
+  - Buddha bowl 50 g · Smoothie 50 g · Frittata 50 g
+- [ ] **Verdure crude per bastoncini (carote, sedano, finocchio, cetrioli)**: 100 g
+  - Hummus 100 g
+- [ ] **Zucchine**: 580 g
+  - Merluzzo 100 g · Cous cous pollo 150 g · Polpette 150 g · Pasta pollo 100 g · Frittata 80 g
+
+### 🍎 Frutta
+
+- [ ] **Avocado**: 50 g
+  - Toast uova avocado 30 g · Tacos 20 g
+- [ ] **Banane**: 820 g
+  - Porridge 180 g · Frutta e frutta secca 100 g · Smoothie 280 g · Pancakes 100 g · Pane e burro arachidi 80 g · Yogurt bowl 80 g
+- [ ] **Frutti di bosco misti**: 880 g
+  - Frutta e frutta secca 450 g · Ricotta e frutti 100 g · Smoothie 150 g · Overnight oats 100 g · Yogurt bowl 80 g
+- [ ] **Mele**: 510 g
+  - Frutta e frutta secca 450 g · Smoothie 60 g
+
+### 🥜 Frutta secca, semi e creme
+
+- [ ] **Burro di arachidi 100%**: 90 g
+  - Smoothie 10 g · Pane e burro arachidi 20 g · Energy balls batch (1 batch) 60 g
+- [ ] **Mandorle**: 80 g
+  - Porridge 20 g · Frutta e frutta secca 30 g · Overnight oats 15 g · Yogurt bowl 15 g
+- [ ] **Nocciole**: 30 g
+  - Frutta e frutta secca 30 g
+- [ ] **Noci**: 15 g
+  - Frutta e frutta secca 10 g · Ricotta e frutti 5 g
+- [ ] **Semi di chia**: 45 g
+  - Smoothie 5 g · Overnight oats 10 g · Yogurt bowl 10 g · Energy balls batch (1 batch) 20 g
+- [ ] **Semi di lino**: 5 g
+  - Smoothie 5 g
+- [ ] **Semi di sesamo**: 3 g
+  - Poké bowl 3 g
+- [ ] **Semi di zucca**: 5 g
+  - Buddha bowl 5 g
+
+### 🫙 Dispensa (oli, salse, conserve)
+
+- [ ] **Alghe wakame reidratate**: 10 g
+  - Poké bowl 10 g
+- [ ] **Amido di mais (maizena)**: 3 g
+  - Teriyaki 3 g
+- [ ] **Brodo vegetale**: 500 g
+  - Chili 100 g · Risotto funghi 400 g
+- [ ] **Cacao amaro in polvere**: 11 g
+  - Smoothie 10 g · Chili 1 g
+- [ ] **Concentrato di pomodoro**: 5 g
+  - Chili 5 g
+- [ ] **Funghi porcini secchi**: 20 g
+  - Risotto funghi 20 g
+- [ ] **Gocce di cioccolato fondente**: 30 g
+  - Energy balls batch (1 batch) 30 g
+- [ ] **Miele**: 108 g
+  - Porridge 10 g · Smoothie 7 g · Ricotta e frutti 10 g · Overnight oats 10 g · Teriyaki 10 g · Yogurt bowl 5 g · Energy balls batch (1 batch) 56 g
+- [ ] **Mirin**: 17 g
+  - Teriyaki 17 g
+- [ ] **Olio di sesamo**: 15 g
+  - Teriyaki 15 g
+- [ ] **Olio extravergine d'oliva**: 140 g
+  - Buddha bowl 5 g · Merluzzo 10 g · Cous cous pollo 15 g · Shakshuka 8 g · Insalata farro 5 g · Polpette 5 g · Pasta pollo 15 g · Tacos 5 g · Risotto funghi 10 g · Fagioli e tonno 15 g · Frittata 10 g · Hummus batch (1 batch) 37 g
+- [ ] **Olive nere denocciolate**: 40 g
+  - Merluzzo 20 g · Insalata farro 20 g
+- [ ] **Passata di pomodoro**: 650 g
+  - Shakshuka 200 g · Polpette 250 g · Pasta pollo 200 g
+- [ ] **Pomodori pelati**: 150 g
+  - Chili 150 g
+- [ ] **Salsa di soia**: 51 g
+  - Poké bowl 17 g · Teriyaki 34 g
+- [ ] **Sciroppo d'acero**: 15 g
+  - Pancakes 15 g
+- [ ] **Senape di Digione**: 5 g
+  - Insalata farro 5 g
+- [ ] **Tahini (pasta di sesamo)**: 55 g
+  - Buddha bowl 5 g · Hummus batch (1 batch) 50 g
+
+### 💊 Integratori
+
+- [ ] **Proteine in polvere (whey)**: 120 g
+  - Smoothie 55 g · Pancakes 15 g · Energy balls batch (1 batch) 50 g
+<!-- GENERATO:spesa_B:fine -->
 
 ---
 
-## 🥜 FRUTTA SECCA E SEMI
-
-### Frutta Secca
-- [ ] **Mandorle**: 200g
-  - Yogurt bowl: 20g
-  - Spuntini: 60g
-  - Smoothie: 20g
-  - Energy balls: opzionale
-
-- [ ] **Noci**: 100g
-  - Spuntini (3x a 20g): 60g
-  - Buffer: 40g
-
-- [ ] **Nocciole**: 50g (opzionale)
-  - Spuntini
-
-- [ ] **Anacardi**: 50g (opzionale)
-
-- [ ] **Pinoli**: 30g
-  - Insalata farro: 10g
-
-### Semi
-- [ ] **Semi di chia**: 100g
-  - Yogurt: 10g
-  - Energy balls: 20g
-  - Uso generale
-
-- [ ] **Semi di lino**: 50g
-  - Smoothie, prep
-
-- [ ] **Semi di sesamo**: 1 busta
-  - Poké, teriyaki, condimenti
-
-
----
-
-## 🫘 LEGUMI (in scatola o secchi)
-
-- [ ] **Fagioli rossi in scatola**: 1 scatola (400g = 240g scolati)
-  - Chili (1x): 120g scolati
-  - Burrito bowl (1x): 80g scolati
-  - Totale: 200g scolati
-
-- [ ] **Fagioli borlotti** (opzione burrito): 1 scatola
-
-- [ ] **Ceci in scatola**: 2 scatole (400g = 480g scolati)
-  - Hummus batch settimanale: 400g scolati
-  - Buffer: 80g
-
-- [ ] **Edamame surgelati**: 1 busta (300g)
-  - Poké: 50g
-  - Teriyaki: 30g (opz)
-
----
-
-## 🫙 DISPENSA - Condimenti e Spezie
-
-### Oli e Grassi
-- [ ] **Olio EVO**: 1 bottiglia (500ml) - per tutta settimana
-- [ ] **Olio di sesamo**: 1 boccetta (100ml)
-  - Poké, teriyaki
-- [ ] **Olio di cocco** (opzionale): per granola
-
-### Burri e Creme
-- [ ] **Burro di arachidi** (100% arachidi, no zuccheri): 1 barattolo
-  - Energy balls: 60g
-  - Pancakes: 10g
-  - Smoothie: 15g
-  - Spuntini: 60g
-
-- [ ] **Burro di mandorle** (opzionale): alternativa
-
-- [ ] **Tahini** (pasta di sesamo): 1 barattolo
-  - Hummus: 50g
-  - Buddha bowl condimento
-
-### Salse
-- [ ] **Salsa di soia**: 1 bottiglia
-  - Poké, teriyaki, curry
-
-- [ ] **Mirin** (opzionale): per teriyaki
-  - Alternativa: aceto riso + zucchero
+## 🫙 DISPENSA - Spezie, Erbe e Aromi (quantità trascurabili)
 
 ### Spezie Essenziali (Controllare Dispensa!)
 - [ ] **Cumino in polvere**: 1 barattolo
@@ -370,71 +416,19 @@
 - [ ] **Timo fresco** (opzionale)
 - [ ] **Aneto fresco** (opzionale)
 
-### Dolcificanti
-- [ ] **Miele**: 1 barattolo
-  - Energy balls: 40ml
-  - Pancakes: 15ml
-  - Smoothie: opz
-  - Uso generale
-
-### Altri Dispensa
-- [ ] **Mais dolce in scatola**: 2 scatole
-  - Burrito bowl: 50g
-  - Chili: 50g
-  - Tacos: 20g
-
-- [ ] **Olive nere denocciolate**: 1 barattolo
-  - Insalata farro: 40g
-  - Merluzzo: 10
-
-- [ ] **Capperi dissalati**: 1 barattolino
-  - Merluzzo
-
-- [ ] **Funghi porcini secchi**: 1 busta (20-30g)
-  - Risotto: 20g
-
-- [ ] **Latte di cocco light**: 1 lattina (400ml)
-  - Curry: 100ml
-
-- [ ] **Gocce cioccolato fondente**: 1 busta
-  - Energy balls: 30g
-
-- [ ] **Vino bianco secco**: 1 bottiglia (uso cucina)
-  - Risotto: 30ml
-
-- [ ] **Brodo vegetale**: 1L (o dadi)
-  - Risotto: 400ml
-  - Chili: 100ml
-
-### Alghe (Opzionali)
-- [ ] **Alghe wakame secche**: 1 bustina
-  - Poké: 10g
+### Aromi
+- [ ] **Aglio**: 1-2 teste
+- [ ] **Limoni**: 3-4 (condimenti, pesce, tahini)
+- [ ] **Lime**: 2-3 (burrito, poké, chili)
+- [ ] **Zenzero fresco**: 1 pezzo piccolo
+- [ ] **Vino bianco secco** (risotto), **capperi** (merluzzo), **aceto di riso** (opzionale)
 
 ---
 
-## 💊 PROTEINE IN POLVERE
+## 🧊 SURGELATI UTILI
 
-- [ ] **Proteine in polvere vaniglia**: 1 barattolo (almeno 500g)
-  - Porridge: 55g (30g x1 + 25g x1)
-  - Pancakes: 25g
-  - Energy balls: 50g
-  - Smoothie: 50g (25g x2)
-  - Totale settimana: ~205g
-
-- [ ] **Proteine in polvere cioccolato** (opzionale): per smoothie chocolate
-
----
-
-## 🧊 SURGELATI (Opzionali per Praticità)
-
-- [ ] **Frutti di bosco surgelati**: 1kg
-  - Alternativa fresco, stessa quantità
-
-- [ ] **Edamame surgelati**: già in lista legumi
-
-- [ ] **Spinaci surgelati**: alternativa freschi (150g = 50g surgelati)
-
-- [ ] **Pane integrale a fette**: congelare per freschezza
+- Frutti di bosco, edamame e spinaci surgelati vanno benissimo al posto dei freschi (spinaci: 50g freschi ≈ 30g surgelati)
+- Il pane integrale si congela a fette e si tosta direttamente
 
 ---
 
